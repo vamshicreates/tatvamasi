@@ -355,7 +355,7 @@
 <script src="videos.js"></script>
 <script>
 (function(){
-  const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], ft:v[5], dur:v[6], views:v[7], theme:v[8]}));
+  const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], ft:v[5], dur:v[6], theme:v[8]}));
   document.getElementById('stat-released').textContent = V.length;
   document.getElementById('yr').textContent = new Date().getFullYear();
 
@@ -374,7 +374,7 @@
     statusText.textContent = current ? names[current] + ' · ' + list.length + ' Tatvas' : 'All ' + list.length + ' Tatvas';
     showAll.hidden = !current;
     grid.innerHTML = list.map(v => {
-      const sub = ['Chapter ' + v.ch, v.ft ? 'Ft. ' + v.ft : '', v.views + ' views'].filter(Boolean).join(' · ');
+      const sub = ['Chapter ' + v.ch, v.ft ? 'Ft. ' + v.ft : ''].filter(Boolean).join(' · ');
       return `<button class="card" data-id="${v.id}" data-title="${esc(v.title)}">
         <div class="thumb">
           <img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${esc(v.title)}">

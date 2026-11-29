@@ -267,7 +267,7 @@
     })[t];
   }
 
-  const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], dur:v[6], views:v[7]}));
+  const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], dur:v[6]}));
   const byTatva = {};
   V.forEach(v => { const k = tatvaOf(v.type); if (k) (byTatva[k] = byTatva[k] || []).push(v); });
 
