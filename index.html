@@ -39,7 +39,9 @@
   nav{position:sticky;top:0;z-index:30;background:rgba(254,250,239,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--gold)}
   nav::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:var(--velvet);opacity:.55}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{transition:opacity .45s ease,transform .45s ease}
   .brand img{height:28px;width:auto;display:block}
+  nav.at-top .brand{opacity:0;transform:translateY(-8px);pointer-events:none}
   nav ul{display:flex;gap:34px;list-style:none}
   nav ul a{font-family:"Josefin Sans";font-size:12px;letter-spacing:.24em;text-transform:uppercase;text-decoration:none;color:var(--choc);padding:6px 0;border-bottom:1px solid transparent;transition:color .25s,border-color .25s}
   nav ul a:hover{color:var(--velvet);border-color:var(--gold)}
@@ -226,7 +228,7 @@
 </head>
 <body>
 
-<nav>
+<nav class="at-top" id="topnav">
   <div class="wrap">
     <a href="#about" class="brand" aria-label="Tatvamasi"><img src="assets/tatvamasi-wordmark.png" alt="Tatvamasi" width="203" height="28"></a>
     <ul>
@@ -243,7 +245,7 @@
 <section id="about">
   <div class="wrap">
     <img class="crest" src="assets/art/flourish-gold.webp" alt="" width="1000" height="305" aria-hidden="true">
-    <h2>Tatvamasi</h2>
+    <h2 id="about-title">Tatvamasi</h2>
     <p class="lede">Timeless words of the truly free, offered to humanity across the ages.</p>
 
     <div class="about-text">
@@ -348,6 +350,13 @@
 <script>
 (function(){
   const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], ft:v[5], dur:v[6], theme:v[8]}));
+  /* one "Tatvamasi" at a time: nav wordmark appears once the page heading has scrolled away */
+  (function(){
+    const nav = document.getElementById('topnav'), t = document.getElementById('about-title');
+    if (!nav || !t || !('IntersectionObserver' in window)) { if (nav) nav.classList.remove('at-top'); return; }
+    new IntersectionObserver(es => es.forEach(e => nav.classList.toggle('at-top', e.isIntersecting)),
+      {rootMargin: '-66px 0px 0px 0px'}).observe(t);
+  })();
   document.getElementById('stat-released').textContent = V.length;
 
   document.querySelectorAll('.path small').forEach(s => { s.textContent = V.filter(v => v.theme == s.dataset.count).length + ' songs'; });
