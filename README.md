@@ -40,5 +40,9 @@ Analytics: play requests, confirmed starts, errors, theme choices, shares, saves
 
 ## Go back to the version before "changes v2"
 
-The site before the redesign is commit `927e824`. To return to it, run `git revert` on the "changes v2" commit and push,
-or choose the earlier deployment in Vercel and press Instant Rollback.
+The site before the redesign is commit `927e824`. Either choose that deployment in Vercel and press Instant Rollback, or run:
+
+```
+git revert --no-edit 927e824..HEAD
+git push
+```
