@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://tatvamasi-pi.vercel.app",
+  "channelUrl": "https://www.youtube.com/@SmitaSpiritual",
+  "subscribeUrl": "https://www.youtube.com/@SmitaSpiritual?sub_confirmation=1",
+  "filmId": "cddv9aEgk8E",
+  "filmDuration": 232,
+  "hero": { "youtubeId": "fQK2JWQfPJA", "frame": 3 },
+  "portrait": { "youtubeId": "ShZCJX6vuAc" },
+  "analytics": { "provider": null }
+}
