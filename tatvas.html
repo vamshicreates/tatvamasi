@@ -213,7 +213,7 @@
       <a href="index.html#smita">Smita</a>
       <a href="https://www.youtube.com/@SmitaSpiritual" target="_blank" rel="noopener">YouTube · @SmitaSpiritual</a>
     </div>
-    <small>© <span id="yr"></span> Smita · Tatvamasi, presented by Old School. Built by <a href="https://swipeupproductions.com/" target="_blank" rel="noopener">Swipeup Productions</a></small>
+    <small>© Tatvamasi · Presented by Smita and Old School. Built by <a href="https://swipeupproductions.com/" target="_blank" rel="noopener">Swipeup Productions</a></small>
   </div>
 </footer>
 
@@ -315,7 +315,6 @@
   const h = location.hash.slice(1);
   if (THEMES.some(t => t.key === h)) { apply(h, false); setTimeout(() => window.scrollTo({top:document.getElementById('filters').offsetTop - 66}), 60); }
 
-  document.getElementById('yr').textContent = new Date().getFullYear();
 
   /* modal player */
   const modal = document.getElementById('modal'), frame = document.getElementById('m-frame');

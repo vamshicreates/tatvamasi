@@ -336,7 +336,7 @@
       <a href="#smita">Smita</a>
       <a href="https://www.youtube.com/@SmitaSpiritual" target="_blank" rel="noopener">YouTube · @SmitaSpiritual</a>
     </div>
-    <small>© <span id="yr"></span> Smita · Tatvamasi, presented by Old School. Built by <a href="https://swipeupproductions.com/" target="_blank" rel="noopener">Swipeup Productions</a></small>
+    <small>© Tatvamasi · Presented by Smita and Old School. Built by <a href="https://swipeupproductions.com/" target="_blank" rel="noopener">Swipeup Productions</a></small>
   </div>
 </footer>
 
@@ -352,7 +352,6 @@
 (function(){
   const V = window.VIDEOS.map(v => ({id:v[0], title:v[1], type:v[2], ch:v[3], no:v[4], ft:v[5], dur:v[6], theme:v[8]}));
   document.getElementById('stat-released').textContent = V.length;
-  document.getElementById('yr').textContent = new Date().getFullYear();
 
   document.querySelectorAll('.path small').forEach(s => { s.textContent = V.filter(v => v.theme == s.dataset.count).length + ' songs'; });
   const names = {1:'Devotion & Surrender', 2:'Wisdom & the Self', 3:'Letting Go & Liberation', 4:'Life Together'};
