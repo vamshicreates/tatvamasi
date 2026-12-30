@@ -229,6 +229,20 @@ p{max-width:65ch;text-wrap:pretty}
 .empty{padding:64px 0;text-align:center}
 .empty p{margin:12px auto 24px}
 
+/* Listen: official thumbnails in the double gold frame */
+.framed{gap:52px 40px;padding:0 7px}
+.framed .thumb{border-radius:0;background:#2a0b0e;box-shadow:0 0 0 1px var(--gold),0 0 0 6px var(--ivory),0 0 0 7px var(--gold);transition:box-shadow .35s,transform .35s}
+.framed .thumb:hover,.framed .thumb:focus-visible{transform:translateY(-4px);box-shadow:0 0 0 1px var(--gold),0 0 0 6px var(--ivory),0 0 0 7px var(--maroon),0 22px 34px -14px rgba(64,13,23,.5)}
+.framed .thumb:focus-visible{outline-offset:9px}
+.tn{width:100%;height:100%;object-fit:cover;transition:transform .7s ease,filter .4s}
+.framed .thumb:hover .tn,.framed .thumb:focus-visible .tn{transform:scale(1.05);filter:brightness(.78)}
+.framed .num{position:absolute;left:0;top:0;padding:6px 11px;background:#7D0103;color:var(--champ);font:600 13px/1.35 var(--ui);letter-spacing:.06em;border-right:1px solid var(--champ);border-bottom:1px solid var(--champ)}
+.framed .num::before{content:attr(data-n)}
+.framed .dur{right:8px;bottom:8px;border-radius:0;padding:3px 8px}
+.framed .pl{inset:0;margin:auto;width:60px;height:60px;font-size:25px;box-shadow:0 0 0 4px rgba(228,192,130,.5);opacity:0;transition:opacity .3s}
+.framed .thumb:hover .pl,.framed .thumb:focus-visible .pl{opacity:1;background:var(--ivory);color:#7D0103}
+.framed .card-b{padding-top:22px}
+
 /* explore */
 .picks{position:sticky;top:var(--head);z-index:20;background:var(--ivory);border-block:1px solid var(--gline)}
 .picks ul{display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:10px;padding:12px 0}
@@ -323,7 +337,7 @@ p{max-width:65ch;text-wrap:pretty}
   .dlg[open]{animation:fade .3s}
   @keyframes fade{from{opacity:0}}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.thumb:hover .still,.thumb:focus-visible .still,.path:hover img{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.thumb:hover .still,.thumb:focus-visible .still,.path:hover img,.framed .thumb:hover,.framed .thumb:focus-visible,.framed .thumb:hover .tn,.framed .thumb:focus-visible .tn{transform:none}}
 
 /* tablet */
 @media (max-width:1180px){

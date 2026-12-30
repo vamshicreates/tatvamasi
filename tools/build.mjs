@@ -99,6 +99,11 @@ function playThumb(s, lang, sizes, entry, o = {}) {
   return `<button class="thumb" type="button" data-play="${s.id}" data-entry="${entry}" aria-label="${esc(t('play_song', { t: title(s, lang), d: time(s.duration) }))}">${songStill(s, sizes, { alt: '', ...o })}<span class="pl">${icon('play')}</span><span class="dur" aria-hidden="true">${time(s.duration)}</span></button>`;
 }
 const heart = (s, lang) => `<button class="heart" type="button" data-save="${s.id}" aria-pressed="false" aria-label="${esc(T(lang)('save', { t: title(s, lang) }))}">${icon('heart')}</button>`;
+// Listen page: the video's own YouTube thumbnail in the double gold frame, with its Tatvam tag
+function thumbCard(s, lang, entry, h, sizes = '(max-width:620px) 92vw, (max-width:1000px) 46vw, 380px') {
+  const t = T(lang), id = s.youtubeId;
+  return `<li class="card" data-id="${s.id}"><button class="thumb" type="button" data-play="${s.id}" data-entry="${entry}" aria-label="${esc(t('play_song', { t: title(s, lang), d: time(s.duration) }))}"><picture><source type="image/webp" srcset="${set(id, '', 1)}" sizes="${sizes}"><img class="tn" src="${yt(id, 'default', 'sd')}" srcset="${set(id)}" sizes="${sizes}" width="1280" height="720" alt="" loading="lazy" decoding="async"></picture><span class="num" data-n="${esc(t('tatvam_n', { n: s.number }))}"></span><span class="dur" aria-hidden="true">${time(s.duration)}</span><span class="pl">${icon('play')}</span></button><div class="card-b"><p class="meta">${esc(L(themes.get(s.theme).title, lang))}</p><${h} class="st"><a href="${songUrl(s, lang)}">${esc(title(s, lang))}</a></${h}>${second(s, lang)}<p class="who">${esc(s.artists.join(', '))}<span class="dot"></span>${esc(t('chapter_n', { n: s.chapter }))}</p></div>${heart(s, lang)}</li>`;
+}
 function card(s, lang, entry, h = 'h3', sizes = '(max-width:620px) 92vw, (max-width:1000px) 46vw, 380px') {
   const t = T(lang);
   return `<li class="card" data-id="${s.id}">${playThumb(s, lang, sizes, entry)}<div class="card-b"><p class="meta">${esc(t('tatvam_n', { n: s.number }))}<span class="th"><span class="dot"></span>${esc(L(themes.get(s.theme).title, lang))}</span></p><${h} class="st"><a href="${songUrl(s, lang)}">${esc(title(s, lang))}</a></${h}>${second(s, lang)}<p class="who">${esc(s.artists.join(', '))}<span class="dot"></span>${esc(t('chapter_n', { n: s.chapter }))}</p></div>${heart(s, lang)}</li>`;
@@ -319,7 +324,7 @@ function listen(lang) {
     </form>
     <div class="bar" id="bar" hidden><p id="count" role="status" aria-live="polite"></p><button type="button" class="link" id="clear" hidden>${esc(t('clear'))}</button><button type="button" class="btn sm ghost" id="play-list">${icon('play')}${esc(t('play_these'))}</button></div>
     <p class="saved-note" id="saved-note" hidden>${esc(t('saved_note'))}</p>
-    <ul class="grid" id="list">${songs.map(s => card(s, lang, 'library', 'h2')).join('')}</ul>
+    <ul class="grid framed" id="list">${songs.map(s => thumbCard(s, lang, 'library', 'h2')).join('')}</ul>
     <div class="empty" id="empty" hidden><h2>${esc(t('empty_h'))}</h2><p id="empty-p">${esc(t('empty_p'))}</p><button type="button" class="btn" id="empty-clear">${esc(t('clear'))}</button></div>
     <div class="more"><button type="button" class="btn" id="more-b" hidden></button></div>
   </div>
