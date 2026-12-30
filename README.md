@@ -13,7 +13,6 @@ If something is wrong (a repeated number, a missing title, an unknown theme) the
 
 - `status`: `draft` and `review` songs show on Vercel preview deployments only. `published` songs go live.
 - `featuredRank`: 1 to 6 pins a song to the home page. Empty places are filled with recent releases.
-- `daily`: `"2027-01-14": "tv027"` chooses Today's Tatva for a date. Other days rotate through the songs.
 - `reflection`: `{ "en": "…" }` adds Smita's own words to a song page once she approves them.
 - `meaning.te`, and `text.te` on a concept, replace the "Available in English" label on Telugu pages.
 - Share previews: run `python3 tools/og.py` after adding a song. Without it the general preview is used.

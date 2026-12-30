@@ -160,12 +160,6 @@ p{max-width:65ch;text-wrap:pretty}
 .prog-l{height:3px;background:var(--sand);margin:20px 0 16px;position:relative}
 .prog-l i{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(var(--p))}
 
-/* today */
-.today{padding-top:0}
-.today-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
-.today-l{font:600 clamp(32px,4vw,52px)/1.08 var(--disp);color:var(--maroon);margin:10px 0 16px}
-.today .meta{margin-top:14px}
-
 /* smita */
 .smita{padding-top:0}
 .port{border-radius:var(--leaf);overflow:hidden;aspect-ratio:1;position:relative;background:var(--maroon);max-width:520px;box-shadow:0 0 0 8px var(--ivory),0 0 0 9px var(--gold);margin:9px}
@@ -364,7 +358,6 @@ p{max-width:65ch;text-wrap:pretty}
 @media (max-width:900px){
   .two,.feat,.read{grid-template-columns:minmax(0,1fr)}
   .idea-side{border-left:0;border-top:1px solid var(--gold);padding:26px 0 0}
-  .today-in{grid-template-columns:minmax(0,1fr)}
   .port{width:min(440px,calc(100% - 18px))}
 }
 /* phone */

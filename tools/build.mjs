@@ -264,14 +264,6 @@ function home(lang) {
   </div>
 </section>
 
-<section class="sec today" id="today" aria-labelledby="today-h" hidden>
-  <div class="wrap today-in">
-    <div id="today-m" class="framed"></div>
-    <div><h2 class="kick" id="today-h">${esc(t('today_h'))}</h2><p class="today-l" id="today-l"></p><p id="today-p"${lang === 'en' ? '' : ' lang="en"'}></p>${lang === 'en' ? '' : `<span class="badge">${esc(t('english_only'))}</span>`}<p class="meta" id="today-s"></p>
-    <div class="acts"><button type="button" class="btn" id="today-play">${icon('play')}${esc(t('listen'))}</button><a class="btn ghost" id="today-m-a" href="${url(lang, '/listen')}">${esc(t('meaning'))}</a><button type="button" class="btn ghost" id="today-share">${icon('share')}${esc(t('share'))}</button></div></div>
-  </div>
-</section>
-
 <section class="sec smita" id="smita" aria-labelledby="smita-h">
   <div class="wrap two">
     <div class="port rv"><picture><source type="image/webp" srcset="https://i.ytimg.com/vi_webp/${site.portrait.youtubeId}/maxresdefault.webp"><img src="https://i.ytimg.com/vi/${site.portrait.youtubeId}/maxresdefault.jpg" width="1280" height="720" alt="${esc(t('smita_alt'))}" loading="lazy" decoding="async"></picture></div>
@@ -399,7 +391,7 @@ V.css = hash('src/style.css'); V.js = hash('src/app.js');
 const JSKEYS = ['save', 'saved_toast', 'removed_toast', 'save_fail', 'showing', 'load_more', 'empty_p', 'empty_saved', 'player_error', 'player_skip', 'queue_pos', 'queue_done', 'copied', 'copy_fail', 'share_image_fail', 'tatvam_n', 'film_title', 'film_label', 'menu', 'close', 'card_h', 'play_song'];
 for (const lang of LANGS) {
   const d = {
-    lang, home: url(lang, '/'), base: site.baseUrl, film: site.filmId, analytics: site.analytics.provider, daily: cat.daily || {},
+    lang, home: url(lang, '/'), base: site.baseUrl, film: site.filmId, analytics: site.analytics.provider,
     text: Object.fromEntries(JSKEYS.map(k => [k, i18n[k][lang]])),
     themes: Object.fromEntries(cat.themes.map(x => [x.id, L(x.title, lang)])),
     concepts: Object.fromEntries(cat.concepts.map(c => [c.id, { name: L(c.name, lang), sub: L(c.sub, lang), sub_en: c.sub.en, text: c.text.en }])),

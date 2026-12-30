@@ -266,19 +266,4 @@
     });
     addEventListener('popstate', () => paint(read()));
   }
-
-  /* ───────── Today’s Tatva: changes at midnight, India time ───────── */
-  const tb = $('#today');
-  if (tb && TV.songs.length) {
-    const day = new Date(Date.now() + 198e5).toISOString().slice(0, 10), n = Math.floor((Date.now() + 198e5) / 864e5);
-    const o = [...TV.songs].sort((a, b) => a.n - b.n), s = song(TV.daily[day]) || o[n % o.length], c = TV.concepts[s.c];
-    $('#today-l').textContent = c.sub; $('#today-p').textContent = c.text; $('#today-s').textContent = s.t + ' · ' + tx('tatvam_n', { n: s.n });
-    const f = 'default', b = document.createElement('button'), im = new Image(), u = (k, e) => 'https://i.ytimg.com/vi' + (e === 'webp' ? '_webp' : '') + '/' + s.y + '/' + k + f + '.' + e;
-    im.className = 'tn'; im.alt = ''; im.loading = 'lazy'; im.width = 1280; im.height = 720; im.sizes = innerWidth > 900 ? '560px' : '92vw';
-    im.srcset = [['mq', 320], ['hq', 480], ['sd', 640], ['maxres', 1280]].map(([k, w]) => u(k, 'webp') + ' ' + w + 'w').join(', '); im.src = u('sd', 'jpg');
-    b.type = 'button'; b.className = 'thumb'; b.dataset.play = s.id; b.dataset.entry = 'today'; b.setAttribute('aria-label', tx('play_song', { t: s.t, d: Math.floor(s.d / 60) + ':' + String(s.d % 60).padStart(2, '0') }));
-    b.innerHTML = '<span class="num" data-n="' + tx('tatvam_n', { n: s.n }) + '"></span><span class="dur" aria-hidden="true">' + Math.floor(s.d / 60) + ':' + String(s.d % 60).padStart(2, '0') + '</span><span class="pl"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span>'; b.prepend(im); $('#today-m').append(b);
-    $('#today-play').dataset.play = s.id; $('#today-play').dataset.entry = 'today'; $('#today-m-a').href = s.u + '#meaning'; $('#today-share').addEventListener('click', e => openShare(s.id, e.currentTarget));
-    tb.hidden = false;
-  }
 })();
