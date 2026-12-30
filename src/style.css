@@ -167,7 +167,6 @@ p{max-width:65ch;text-wrap:pretty}
 .today-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
 .today-l{font:600 clamp(32px,4vw,52px)/1.08 var(--disp);color:var(--maroon);margin:10px 0 16px}
 .today .meta{margin-top:14px}
-.today .thumb{border-radius:var(--leaf)}
 
 /* smita */
 .smita{padding-top:0}

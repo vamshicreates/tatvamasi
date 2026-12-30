@@ -269,7 +269,7 @@ function home(lang) {
 
 <section class="sec today" id="today" aria-labelledby="today-h" hidden>
   <div class="wrap today-in">
-    <div id="today-m"></div>
+    <div id="today-m" class="framed"></div>
     <div><h2 class="kick" id="today-h">${esc(t('today_h'))}</h2><p class="today-l" id="today-l"></p><p id="today-p"${lang === 'en' ? '' : ' lang="en"'}></p>${lang === 'en' ? '' : `<span class="badge">${esc(t('english_only'))}</span>`}<p class="meta" id="today-s"></p>
     <div class="acts"><button type="button" class="btn" id="today-play">${icon('play')}${esc(t('listen'))}</button><a class="btn ghost" id="today-m-a" href="${url(lang, '/listen')}">${esc(t('meaning'))}</a><button type="button" class="btn ghost" id="today-share">${icon('share')}${esc(t('share'))}</button></div></div>
   </div>
@@ -406,7 +406,7 @@ for (const lang of LANGS) {
     text: Object.fromEntries(JSKEYS.map(k => [k, i18n[k][lang]])),
     themes: Object.fromEntries(cat.themes.map(x => [x.id, L(x.title, lang)])),
     concepts: Object.fromEntries(cat.concepts.map(c => [c.id, { name: L(c.name, lang), sub: L(c.sub, lang), sub_en: c.sub.en, text: c.text.en }])),
-    songs: songs.map(s => ({ id: s.id, n: s.number, y: s.youtubeId, u: songUrl(s, lang), t: title(s, lang), en: s.title.en, d: s.duration, ch: s.chapter, th: s.theme, c: s.concepts[0], cs: s.concepts, m: s.moods, a: s.artists.join(', '), art: [s.artwork.frame, s.artwork.zoom, s.artwork.x, s.artwork.y], k: [s.title.en, s.title.te, ...s.aliases, ...s.artists, ...(s.poet ? [poets.get(s.poet).name.en, poets.get(s.poet).name.te, ...poets.get(s.poet).aliases] : [])].filter(Boolean) }))
+    songs: songs.map(s => ({ id: s.id, n: s.number, y: s.youtubeId, u: songUrl(s, lang), t: title(s, lang), en: s.title.en, d: s.duration, ch: s.chapter, th: s.theme, c: s.concepts[0], cs: s.concepts, m: s.moods, a: s.artists.join(', '), k: [s.title.en, s.title.te, ...s.aliases, ...s.artists, ...(s.poet ? [poets.get(s.poet).name.en, poets.get(s.poet).name.te, ...poets.get(s.poet).aliases] : [])].filter(Boolean) }))
   };
   const js = 'window.TV=' + JSON.stringify(d) + ';';
   V.data[lang] = crypto.createHash('sha1').update(js).digest('hex').slice(0, 8);
