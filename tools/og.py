@@ -11,7 +11,6 @@ CSS = f"""
 @font-face{{font-family:C;font-weight:600;src:url({A}/fonts/cormorant-garamond-latin-600-normal.woff2);unicode-range:U+0-FF}}
 @font-face{{font-family:C;font-weight:600;src:url({A}/fonts/cormorant-garamond-latin-ext-600-normal.woff2);unicode-range:U+100-24F}}
 @font-face{{font-family:M;font-weight:200 800;src:url({A}/fonts/manrope-latin-wght-normal.woff2)}}
-@font-face{{font-family:T;src:url({A}/fonts/noto-serif-telugu-telugu-400-normal.woff2)}}
 *{{box-sizing:border-box;margin:0}}body{{width:1200px;height:630px;background:#400D17;color:#FBF3E5;font-family:M;position:relative;overflow:hidden}}
 .p{{position:absolute;right:70px;top:45px;width:324px;height:540px;border-radius:130px 10px 130px 10px;background:url({A}/art/lotus-panel.webp) center/cover;box-shadow:0 0 0 7px #400D17,0 0 0 9px #C49A5A}}
 .p img{{position:absolute;left:50%;top:50%;width:168px;transform:translate(-50%,-50%)}}
@@ -24,7 +23,7 @@ jobs = {'default': page('Nāda to Nirvāna', '', '100 timeless spiritual composi
         'listen': page('Listen', '', 'Every Tatvamasi song, by Smita', ''),
         'explore': page('Explore the Wisdom', '', 'Four paths into Tatvamasi, by Smita', '')}
 for s in cat['songs']:
-    jobs[s['slug']] = page(s['title']['en'], s['title'].get('te', ''), f"Tatvam {s['number']}  ·  {th[s['theme']]['title']['en']}", th[s['theme']]['icon'])
+    jobs[s['slug']] = page(s['title'], '', f"Tatvam {s['number']}  ·  {th[s['theme']]['title']}", th[s['theme']]['icon'])
 out = R / 'assets/og'; out.mkdir(exist_ok=True)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1200, 'height': 630}); tmp = R / 'assets/og/_.html'

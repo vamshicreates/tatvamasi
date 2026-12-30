@@ -13,7 +13,7 @@
      data/site.json, and never when the visitor asks not to be tracked. Search text is never included. */
   const mayTrack = TV.analytics && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1';
   function track(name, data) {
-    const d = Object.assign({ page, locale: TV.lang, device: innerWidth < 700 ? 'phone' : innerWidth < 1100 ? 'tablet' : 'desktop' }, data);
+    const d = Object.assign({ page, device: innerWidth < 700 ? 'phone' : innerWidth < 1100 ? 'tablet' : 'desktop' }, data);
     window.dispatchEvent(new CustomEvent('tatvamasi:event', { detail: Object.assign({ name }, d) }));
     if (mayTrack && TV.analytics === 'vercel') { window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; window.va('event', { name, data: d }); }
   }
@@ -47,7 +47,6 @@
     const a = e.target.closest('a'); if (!a) return;
     if (a.matches('[data-home]') && page === 'home') { e.preventDefault(); scrollTo({ top: 0 }); history.replaceState(null, '', location.pathname); }
     if (a.id === 'to-top') { e.preventDefault(); scrollTo({ top: 0 }); $('.brand').focus({ preventScroll: true }); }
-    if (a.dataset.lang) { store.set('tv:lang', a.dataset.lang); a.href = a.getAttribute('href').split(/[?#]/)[0] + location.search + location.hash; }
     if (a.dataset.out) track(a.dataset.out === 'subscribe' ? 'subscribe_click' : 'outbound_click', { target: a.dataset.out });
     if (a.dataset.themeLink) track('theme_select', { theme: a.dataset.themeLink, entry: 'home' });
   });
@@ -87,7 +86,7 @@
   function start() {
     halt(); started = false; err.hidden = true; const r = run;
     const f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + now.y + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1&hl=' + TV.lang + '&origin=' + encodeURIComponent(location.origin);
+    f.src = 'https://www.youtube-nocookie.com/embed/' + now.y + '?autoplay=1&rel=0&playsinline=1&enablejsapi=1&hl=en&origin=' + encodeURIComponent(location.origin);
     f.title = now.t; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
     let ready = false; f.addEventListener('load', () => { ready = true; });
     frame.append(f);
@@ -167,19 +166,19 @@
   const pic = src => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
   async function draw() {
     const s = song(mid), c = TV.concepts[s.c], W = 1080, H = +$('[name=mk]:checked', M).value, g = cv.getContext('2d');
-    const tall = H > 1500; cv.width = W; cv.height = H; cv.setAttribute('aria-label', c.sub_en + '. ' + s.en + ', Tatvam ' + s.n);
+    const tall = H > 1500; cv.width = W; cv.height = H; cv.setAttribute('aria-label', c.sub + '. ' + s.t + ', Tatvam ' + s.n);
     const [bg, logo] = await Promise.all([pic('/assets/art/lotus-panel.webp'), pic('/assets/wordmark-light.webp'), document.fonts.load('600 90px Cormorant', 'Aā'), document.fonts.load('400 40px "EB Garamond"'), document.fonts.load('600 30px Manrope')]);
     const k = Math.max(W / bg.width, H / bg.height); g.drawImage(bg, (W - bg.width * k) / 2, (H - bg.height * k) / 2, bg.width * k, bg.height * k);
     g.fillStyle = 'rgba(64,13,23,.38)'; g.fillRect(0, 0, W, H);
     g.strokeStyle = '#C49A5A'; g.lineWidth = 2; g.strokeRect(38, 38, W - 76, H - 76);
     g.textAlign = 'center'; g.textBaseline = 'alphabetic';
     const wrap = (t, w) => { const o = []; let l = ''; for (const x of t.split(' ')) { const n = l ? l + ' ' + x : x; if (g.measureText(n).width > w && l) { o.push(l); l = x; } else l = n; } o.push(l); return o; };
-    g.font = '600 104px Cormorant'; const head = wrap(c.sub_en, 860); g.font = '400 42px "EB Garamond"'; const body = wrap(c.text, 780);
+    g.font = '600 104px Cormorant'; const head = wrap(c.sub, 860); g.font = '400 42px "EB Garamond"'; const body = wrap(c.text, 780);
     let y = (H - (head.length * 104 + 44 + body.length * 58)) / 2 + 60; if (!tall) y += 10;
     g.fillStyle = '#FBF3E5'; g.font = '600 104px Cormorant'; for (const l of head) { g.fillText(l, W / 2, y); y += 104; }
     y += 14; g.font = '400 42px "EB Garamond"'; for (const l of body) { g.fillText(l, W / 2, y); y += 58; }
     const lw = 330; g.drawImage(logo, (W - lw) / 2, tall ? 190 : 120, lw, lw * logo.height / logo.width);
-    const b = H - (tall ? 210 : 130); g.fillStyle = '#E4C697'; g.font = '600 34px Manrope'; g.fillText(s.en, W / 2, b); g.font = '500 27px Manrope'; g.fillText('Tatvam ' + s.n + '  ·  ' + 'Smita', W / 2, b + 44);
+    const b = H - (tall ? 210 : 130); g.fillStyle = '#E4C697'; g.font = '600 34px Manrope'; g.fillText(s.t, W / 2, b); g.font = '500 27px Manrope'; g.fillText('Tatvam ' + s.n + '  ·  ' + 'Smita', W / 2, b + 44);
   }
   const blob = () => new Promise(ok => cv.toBlob(ok, 'image/png'));
   const fname = () => 'tatvamasi-' + song(mid).u.split('/').pop() + '-' + cv.width + 'x' + cv.height + '.png';

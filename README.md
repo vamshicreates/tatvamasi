@@ -13,10 +13,9 @@ If something is wrong (a repeated number, a missing title, an unknown theme) the
 
 - `status`: `draft` and `review` songs show on Vercel preview deployments only. `published` songs go live.
 - `featuredRank`: 1 to 6 pins a song to the home page. Empty places are filled with recent releases.
-- `reflection`: `{ "en": "…" }` adds Smita's own words to a song page once she approves them.
-- `meaning.te`, and `text.te` on a concept, replace the "Available in English" label on Telugu pages.
+- `reflection`: `"…"` adds Smita's own words to a song page once she approves them.
 - Share previews: run `python3 tools/og.py` after adding a song. Without it the general preview is used.
-- Renamed a slug? Add `{ "source": "/tatvam/old", "destination": "/tatvam/new", "permanent": true }` to `redirects` in `vercel.json`, and the same for `/te/tatvam/…`.
+- Renamed a slug? Add `{ "source": "/tatvam/old", "destination": "/tatvam/new", "permanent": true }` to `redirects` in `vercel.json`.
 
 This repository may be public, so keep rights and permission records out of it.
 
@@ -25,7 +24,7 @@ This repository may be public, so keep rights and permission records out of it.
 | Path | What it holds |
 | --- | --- |
 | `data/catalogue.json` | Every song, theme, concept, poet and feeling |
-| `data/i18n.json` | Every word of the interface, in English and Telugu |
+| `data/text.json` | Every word of the interface |
 | `data/site.json` | Address, channel links, hero still, analytics provider |
 | `src/` | Styles and behaviour |
 | `tools/build.mjs` | Checks the catalogue and writes the site to `dist/` (`node tools/build.mjs`) |

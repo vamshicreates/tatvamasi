@@ -4,566 +4,328 @@
     {
       "id": "devotion",
       "icon": "medal-devotion",
-      "title": {
-        "en": "Devotion & Surrender",
-        "te": "భక్తి, శరణాగతి"
-      },
-      "prompt": {
-        "en": "Where do I turn when I feel alone?",
-        "te": "ఒంటరిగా అనిపించినప్పుడు నేను ఎవరిని ఆశ్రయించాలి?"
-      },
-      "intro": {
-        "en": "Songs that sing to the Divine, take refuge, and pray with a question.",
-        "te": "దైవాన్ని కీర్తించే, శరణు కోరే, ప్రశ్నిస్తూ ప్రార్థించే పాటలు."
-      }
+      "title": "Devotion & Surrender",
+      "prompt": "Where do I turn when I feel alone?",
+      "intro": "Songs that sing to the Divine, take refuge, and pray with a question."
     },
     {
       "id": "wisdom",
       "icon": "medal-wisdom",
-      "title": {
-        "en": "Wisdom & the Self",
-        "te": "జ్ఞానం, ఆత్మ"
-      },
-      "prompt": {
-        "en": "Who am I beyond my name and identity?",
-        "te": "నా పేరు, గుర్తింపులకు అతీతంగా నేను ఎవరిని?"
-      },
-      "intro": {
-        "en": "Songs that turn the question towards the one who is asking it.",
-        "te": "ప్రశ్న అడుగుతున్న వారి వైపే ప్రశ్నను తిప్పే పాటలు."
-      }
+      "title": "Wisdom & the Self",
+      "prompt": "Who am I beyond my name and identity?",
+      "intro": "Songs that turn the question towards the one who is asking it."
     },
     {
       "id": "liberation",
       "icon": "medal-liberation",
-      "title": {
-        "en": "Letting Go & Liberation",
-        "te": "వైరాగ్యం, విముక్తి"
-      },
-      "prompt": {
-        "en": "How do I find peace in a changing world?",
-        "te": "మారుతున్న ఈ లోకంలో శాంతిని ఎలా కనుగొనాలి?"
-      },
-      "intro": {
-        "en": "Songs about caring for what is here today while loosening our hold on tomorrow.",
-        "te": "నేడు ఉన్నదాన్ని ప్రేమిస్తూనే, రేపటిపై పట్టు సడలించడం నేర్పే పాటలు."
-      }
+      "title": "Letting Go & Liberation",
+      "prompt": "How do I find peace in a changing world?",
+      "intro": "Songs about caring for what is here today while loosening our hold on tomorrow."
     },
     {
       "id": "together",
       "icon": "medal-together",
-      "title": {
-        "en": "Life Together",
-        "te": "కలిసి జీవించడం"
-      },
-      "prompt": {
-        "en": "How can I see myself in another?",
-        "te": "ఎదుటివారిలో నన్ను నేను ఎలా చూడగలను?"
-      },
-      "intro": {
-        "en": "Songs of honest words, equal dignity, love of country and a prayer for peace.",
-        "te": "నిజాయితీ, సమాన గౌరవం, దేశభక్తి, శాంతి ప్రార్థనల పాటలు."
-      }
+      "title": "Life Together",
+      "prompt": "How can I see myself in another?",
+      "intro": "Songs of honest words, equal dignity, love of country and a prayer for peace."
     }
   ],
   "concepts": [
     {
       "id": "advaitha-bhakti",
       "theme": "devotion",
-      "name": {
-        "en": "Advaitha Bhakti Tatvam",
-        "te": "అద్వైత భక్తి తత్వం"
-      },
-      "sub": {
-        "en": "Finding the Divine within",
-        "te": "దైవాన్ని లోపలే కనుగొనడం"
-      },
-      "text": {
-        "en": "We may begin by singing to a beloved form of the Divine. As that love deepens, we begin to recognise the same presence within ourselves."
-      },
+      "name": "Advaitha Bhakti Tatvam",
+      "sub": "Finding the Divine within",
+      "text": "We may begin by singing to a beloved form of the Divine. As that love deepens, we begin to recognise the same presence within ourselves.",
       "needsReview": false
     },
     {
       "id": "sharanagathi",
       "theme": "devotion",
-      "name": {
-        "en": "Sharanagathi Tatvam",
-        "te": "శరణాగతి తత్వం"
-      },
-      "sub": {
-        "en": "Taking refuge",
-        "te": "శరణు పొందడం"
-      },
-      "text": {
-        "en": "Sometimes the most honest prayer is simply, “Stay with me.” Sharanagathi gives voice to the trust with which we place our fears and hopes in the care of the Divine."
-      },
+      "name": "Sharanagathi Tatvam",
+      "sub": "Taking refuge",
+      "text": "Sometimes the most honest prayer is simply, “Stay with me.” Sharanagathi gives voice to the trust with which we place our fears and hopes in the care of the Divine.",
       "needsReview": false
     },
     {
       "id": "vedanta-bhakti",
       "theme": "devotion",
-      "name": {
-        "en": "Vedanta Bhakti Tatvam",
-        "te": "వేదాంత భక్తి తత్వం"
-      },
-      "sub": {
-        "en": "Wisdom through prayer",
-        "te": "ప్రార్థన ద్వారా జ్ఞానం"
-      },
-      "text": {
-        "en": "A prayer can hold a question as well as a wish. Through devotion, these songs invite us to ask what truly nourishes us and what is worth seeking in life."
-      },
+      "name": "Vedanta Bhakti Tatvam",
+      "sub": "Wisdom through prayer",
+      "text": "A prayer can hold a question as well as a wish. Through devotion, these songs invite us to ask what truly nourishes us and what is worth seeking in life.",
       "needsReview": false
     },
     {
       "id": "bhakti",
       "theme": "devotion",
-      "name": {
-        "en": "Bhakti Tatvam",
-        "te": "భక్తి తత్వం"
-      },
-      "sub": {
-        "en": "The offering of the heart",
-        "te": "హృదయ సమర్పణ"
-      },
-      "text": {
-        "en": "A flower, a polished lamp, a song on the road up the hill. Bhakti finds worship in small acts done with love, and in the many voices that join along the way."
-      },
+      "name": "Bhakti Tatvam",
+      "sub": "The offering of the heart",
+      "text": "A flower, a polished lamp, a song on the road up the hill. Bhakti finds worship in small acts done with love, and in the many voices that join along the way.",
       "needsReview": true
     },
     {
       "id": "shishu",
       "theme": "devotion",
-      "name": {
-        "en": "Shishu Tatvam",
-        "te": "శిశు తత్వం"
-      },
-      "sub": {
-        "en": "The power of gentleness",
-        "te": "సౌమ్యతలోని శక్తి"
-      },
-      "text": {
-        "en": "Many traditions welcome the Divine as a child. Shishu Tatvam reflects on innocence, humility and a love strong enough to be gentle."
-      },
+      "name": "Shishu Tatvam",
+      "sub": "The power of gentleness",
+      "text": "Many traditions welcome the Divine as a child. Shishu Tatvam reflects on innocence, humility and a love strong enough to be gentle.",
       "needsReview": true
     },
     {
       "id": "vedanta",
       "theme": "wisdom",
-      "name": {
-        "en": "Vedanta Tatvam",
-        "te": "వేదాంత తత్వం"
-      },
-      "sub": {
-        "en": "The enduring questions",
-        "te": "శాశ్వతమైన ప్రశ్నలు"
-      },
-      "text": {
-        "en": "What is the Self? What endures in a changing world? These compositions invite us into the questions at the heart of Vedanta and give us space to reflect on them."
-      },
+      "name": "Vedanta Tatvam",
+      "sub": "The enduring questions",
+      "text": "What is the Self? What endures in a changing world? These compositions invite us into the questions at the heart of Vedanta and give us space to reflect on them.",
       "needsReview": false
     },
     {
       "id": "advaita-vedanta",
       "theme": "wisdom",
-      "name": {
-        "en": "Advaita Vedanta Tatvam",
-        "te": "అద్వైత వేదాంత తత్వం"
-      },
-      "sub": {
-        "en": "The wisdom of oneness",
-        "te": "ఏకత్వ జ్ఞానం"
-      },
-      "text": {
-        "en": "The world appears to us in countless forms. Advaita asks us to contemplate one reality underlying them all, including the person asking the question."
-      },
+      "name": "Advaita Vedanta Tatvam",
+      "sub": "The wisdom of oneness",
+      "text": "The world appears to us in countless forms. Advaita asks us to contemplate one reality underlying them all, including the person asking the question.",
       "needsReview": false
     },
     {
       "id": "advaitha-atma",
       "theme": "wisdom",
-      "name": {
-        "en": "Advaitha Atma Tatvam",
-        "te": "అద్వైత ఆత్మ తత్వం"
-      },
-      "sub": {
-        "en": "The Self beyond the body",
-        "te": "దేహానికి అతీతమైన ఆత్మ"
-      },
-      "text": {
-        "en": "The body ages, our roles change, and familiar things pass away. These songs ask us to look more closely at the Self that endures through change and its oneness with the whole of life."
-      },
+      "name": "Advaitha Atma Tatvam",
+      "sub": "The Self beyond the body",
+      "text": "The body ages, our roles change, and familiar things pass away. These songs ask us to look more closely at the Self that endures through change and its oneness with the whole of life.",
       "needsReview": false
     },
     {
       "id": "aatma-gnana",
       "theme": "wisdom",
-      "name": {
-        "en": "Aatma Gnana Tatvam",
-        "te": "ఆత్మ జ్ఞాన తత్వం"
-      },
-      "sub": {
-        "en": "Knowing oneself",
-        "te": "తనను తాను తెలుసుకోవడం"
-      },
-      "text": {
-        "en": "Who am I beneath my name, my work and the roles I play? Aatma Gnana begins with the intimate act of turning that question towards oneself."
-      },
+      "name": "Aatma Gnana Tatvam",
+      "sub": "Knowing oneself",
+      "text": "Who am I beneath my name, my work and the roles I play? Aatma Gnana begins with the intimate act of turning that question towards oneself.",
       "needsReview": false
     },
     {
       "id": "gnana",
       "theme": "wisdom",
-      "name": {
-        "en": "Gnana Tatvam",
-        "te": "జ్ఞాన తత్వం"
-      },
-      "sub": {
-        "en": "Seeing with discernment",
-        "te": "వివేకంతో చూడడం"
-      },
-      "text": {
-        "en": "A familiar verse can take on a different meaning after we have lived through loss, joy or uncertainty. Gnana explores the understanding that lets us see an experience more clearly."
-      },
+      "name": "Gnana Tatvam",
+      "sub": "Seeing with discernment",
+      "text": "A familiar verse can take on a different meaning after we have lived through loss, joy or uncertainty. Gnana explores the understanding that lets us see an experience more clearly.",
       "needsReview": false
     },
     {
       "id": "vairagya",
       "theme": "liberation",
-      "name": {
-        "en": "Vairagya Tatvam",
-        "te": "వైరాగ్య తత్వం"
-      },
-      "sub": {
-        "en": "The art of letting go",
-        "te": "వదిలివేయడం అనే కళ"
-      },
-      "text": {
-        "en": "We can love someone deeply and still accept that life will change. Vairagya explores how to care for what is here today while loosening our hold on how it must be tomorrow."
-      },
+      "name": "Vairagya Tatvam",
+      "sub": "The art of letting go",
+      "text": "We can love someone deeply and still accept that life will change. Vairagya explores how to care for what is here today while loosening our hold on how it must be tomorrow.",
       "needsReview": false
     },
     {
       "id": "moksha",
       "theme": "liberation",
-      "name": {
-        "en": "Moksha Tatvam",
-        "te": "మోక్ష తత్వం"
-      },
-      "sub": {
-        "en": "Spiritual freedom",
-        "te": "ఆధ్యాత్మిక స్వేచ్ఛ"
-      },
-      "text": {
-        "en": "What keeps us bound, and what allows us to be free? These songs contemplate liberation and the deep shift in understanding that the word Moksha holds."
-      },
+      "name": "Moksha Tatvam",
+      "sub": "Spiritual freedom",
+      "text": "What keeps us bound, and what allows us to be free? These songs contemplate liberation and the deep shift in understanding that the word Moksha holds.",
       "needsReview": false
     },
     {
       "id": "moral-wisdom",
       "theme": "together",
-      "name": {
-        "en": "Moral Wisdom Tatvam",
-        "te": "నీతి తత్వం"
-      },
-      "sub": {
-        "en": "Wisdom in daily choices",
-        "te": "రోజువారీ ఎంపికలలో వివేకం"
-      },
-      "text": {
-        "en": "An honest word, a promise kept, the choice to admit a mistake. These songs bring wisdom into the ordinary moments in which our character takes shape."
-      },
+      "name": "Moral Wisdom Tatvam",
+      "sub": "Wisdom in daily choices",
+      "text": "An honest word, a promise kept, the choice to admit a mistake. These songs bring wisdom into the ordinary moments in which our character takes shape.",
       "needsReview": false
     },
     {
       "id": "samajika",
       "theme": "together",
-      "name": {
-        "en": "Samajika Tatvam",
-        "te": "సామాజిక తత్వం"
-      },
-      "sub": {
-        "en": "A reflection on society",
-        "te": "సమాజంపై ఒక ఆలోచన"
-      },
-      "text": {
-        "en": "How much do a family name, a custom or a community’s approval shape the way we see someone? These songs turn a thoughtful eye towards the social world we inherit and help create."
-      },
+      "name": "Samajika Tatvam",
+      "sub": "A reflection on society",
+      "text": "How much do a family name, a custom or a community’s approval shape the way we see someone? These songs turn a thoughtful eye towards the social world we inherit and help create.",
       "needsReview": false
     },
     {
       "id": "social-equality",
       "theme": "together",
-      "name": {
-        "en": "Social Equality and Justice",
-        "te": "సామాజిక సమానత, న్యాయం"
-      },
-      "sub": {
-        "en": "The dignity of every person",
-        "te": "ప్రతి వ్యక్తి గౌరవం"
-      },
-      "text": {
-        "en": "Whose voice do we listen to, and whom do we overlook? These songs question divisions of caste and status and call us to honour each person’s dignity in how we treat them."
-      },
+      "name": "Social Equality and Justice",
+      "sub": "The dignity of every person",
+      "text": "Whose voice do we listen to, and whom do we overlook? These songs question divisions of caste and status and call us to honour each person’s dignity in how we treat them.",
       "needsReview": false
     },
     {
       "id": "desa-bhakti",
       "theme": "together",
-      "name": {
-        "en": "Desa Bhakti Tatvam",
-        "te": "దేశభక్తి తత్వం"
-      },
-      "sub": {
-        "en": "Love of country and its people",
-        "te": "దేశం, దేశ ప్రజలపై ప్రేమ"
-      },
-      "text": {
-        "en": "A country comes alive through its people. Desa Bhakti finds an expression of love for one’s homeland in caring for neighbours, sharing responsibility and contributing to the common good."
-      },
+      "name": "Desa Bhakti Tatvam",
+      "sub": "Love of country and its people",
+      "text": "A country comes alive through its people. Desa Bhakti finds an expression of love for one’s homeland in caring for neighbours, sharing responsibility and contributing to the common good.",
       "needsReview": false
     },
     {
       "id": "vishwa-shanti",
       "theme": "together",
-      "name": {
-        "en": "Vishwa Shanti Tatvam",
-        "te": "విశ్వ శాంతి తత్వం"
-      },
-      "sub": {
-        "en": "A prayer for peace",
-        "te": "శాంతి కోసం ప్రార్థన"
-      },
-      "text": {
-        "en": "What would it mean to greet a stranger with the goodwill we offer a friend? These songs carry that wish beyond our own homes and communities into a prayer for peace across the world."
-      },
+      "name": "Vishwa Shanti Tatvam",
+      "sub": "A prayer for peace",
+      "text": "What would it mean to greet a stranger with the goodwill we offer a friend? These songs carry that wish beyond our own homes and communities into a prayer for peace across the world.",
       "needsReview": false
     }
   ],
   "poets": [
     {
       "id": "annamacharya",
-      "name": {
-        "en": "Tallapaka Annamacharya",
-        "te": "తాళ్లపాక అన్నమాచార్య"
-      },
-      "context": {
-        "en": "Annamacharya was a fifteenth-century Telugu poet and composer whose songs are addressed to Lord Venkateswara of Tirumala."
-      },
+      "name": "Tallapaka Annamacharya",
+      "context": "Annamacharya was a fifteenth-century Telugu poet and composer whose songs are addressed to Lord Venkateswara of Tirumala.",
       "aliases": [
-        "Annamayya"
+        "Annamayya",
+        "తాళ్లపాక అన్నమాచార్య"
       ]
     },
     {
       "id": "sadasiva-brahmendra",
-      "name": {
-        "en": "Sadasiva Brahmendra",
-        "te": "సదాశివ బ్రహ్మేంద్ర"
-      },
-      "context": {
-        "en": "Sadasiva Brahmendra was a saint of the Tamil country who joined devotion and Advaita philosophy in short songs that are still widely sung."
-      },
+      "name": "Sadasiva Brahmendra",
+      "context": "Sadasiva Brahmendra was a saint of the Tamil country who joined devotion and Advaita philosophy in short songs that are still widely sung.",
       "aliases": [
-        "Sadashiva Brahmendra"
+        "Sadashiva Brahmendra",
+        "సదాశివ బ్రహ్మేంద్ర"
       ]
     },
     {
       "id": "adi-shankaracharya",
-      "name": {
-        "en": "Adi Shankaracharya",
-        "te": "ఆది శంకరాచార్య"
-      },
-      "context": {
-        "en": "Adi Shankaracharya was the teacher who gave Advaita Vedanta its classical form. Many hymns are attributed to him by tradition."
-      },
+      "name": "Adi Shankaracharya",
+      "context": "Adi Shankaracharya was the teacher who gave Advaita Vedanta its classical form. Many hymns are attributed to him by tradition.",
       "aliases": [
         "Shankara",
-        "Sankaracharya"
+        "Sankaracharya",
+        "ఆది శంకరాచార్య"
       ]
     },
     {
       "id": "vemana",
-      "name": {
-        "en": "Yogi Vemana",
-        "te": "యోగి వేమన"
-      },
-      "context": {
-        "en": "Vemana wrote plain, sharp Telugu verses that generations of children have learned by heart."
-      },
+      "name": "Yogi Vemana",
+      "context": "Vemana wrote plain, sharp Telugu verses that generations of children have learned by heart.",
       "aliases": [
-        "Vemana"
+        "Vemana",
+        "యోగి వేమన"
       ]
     },
     {
       "id": "veda-vyasa",
-      "name": {
-        "en": "Veda Vyasa",
-        "te": "వేద వ్యాస"
-      },
-      "context": {
-        "en": "Tradition credits Veda Vyasa with the Mahabharata, which contains the Bhagavad Gita."
-      },
+      "name": "Veda Vyasa",
+      "context": "Tradition credits Veda Vyasa with the Mahabharata, which contains the Bhagavad Gita.",
       "aliases": [
-        "Vedavyasa"
+        "Vedavyasa",
+        "వేద వ్యాస"
       ]
     },
     {
       "id": "appayya-dikshitar",
-      "name": {
-        "en": "Appayya Dikshitar",
-        "te": "అప్పయ్య దీక్షితర్"
-      },
-      "context": {
-        "en": "Appayya Dikshitar was a sixteenth-century scholar and devotee of Shiva from the Tamil country."
-      },
+      "name": "Appayya Dikshitar",
+      "context": "Appayya Dikshitar was a sixteenth-century scholar and devotee of Shiva from the Tamil country.",
       "aliases": [
-        "Appayya Dikshita"
+        "Appayya Dikshita",
+        "అప్పయ్య దీక్షితర్"
       ]
     },
     {
       "id": "gurajada-apparao",
-      "name": {
-        "en": "Gurajada Apparao",
-        "te": "గురజాడ అప్పారావు"
-      },
-      "context": {
-        "en": "Gurajada Apparao (1862–1915) helped bring everyday spoken Telugu into modern literature."
-      },
+      "name": "Gurajada Apparao",
+      "context": "Gurajada Apparao (1862–1915) helped bring everyday spoken Telugu into modern literature.",
       "aliases": [
-        "Gurazada"
+        "Gurazada",
+        "గురజాడ అప్పారావు"
       ]
     },
     {
       "id": "chandrasekharendra-saraswati",
-      "name": {
-        "en": "Chandrasekharendra Saraswati",
-        "te": "చంద్రశేఖరేంద్ర సరస్వతి"
-      },
-      "context": {
-        "en": "Sri Chandrasekharendra Saraswati, revered as the Sage of Kanchi, was the head of the Kanchi Kamakoti Peetham."
-      },
+      "name": "Chandrasekharendra Saraswati",
+      "context": "Sri Chandrasekharendra Saraswati, revered as the Sage of Kanchi, was the head of the Kanchi Kamakoti Peetham.",
       "aliases": [
         "Kanchi Paramacharya",
-        "Mahaperiyava"
+        "Mahaperiyava",
+        "చంద్రశేఖరేంద్ర సరస్వతి"
       ]
     },
     {
       "id": "pedda-tirumalacharya",
-      "name": {
-        "en": "Pedda Tirumalacharya",
-        "te": "పెద తిరుమలాచార్య"
-      },
-      "context": {
-        "en": "Pedda Tirumalacharya, the son of Annamacharya, carried on his father’s tradition of song."
-      },
-      "aliases": []
+      "name": "Pedda Tirumalacharya",
+      "context": "Pedda Tirumalacharya, the son of Annamacharya, carried on his father’s tradition of song.",
+      "aliases": [
+        "పెద తిరుమలాచార్య"
+      ]
     },
     {
       "id": "vinjamuri-seetha-devi",
-      "name": {
-        "en": "Vinjamuri Seetha Devi",
-        "te": "వింజమూరి సీతాదేవి"
-      },
-      "context": {
-        "en": "Vinjamuri Seetha Devi is remembered for her work with Telugu folk song."
-      },
-      "aliases": []
+      "name": "Vinjamuri Seetha Devi",
+      "context": "Vinjamuri Seetha Devi is remembered for her work with Telugu folk song.",
+      "aliases": [
+        "వింజమూరి సీతాదేవి"
+      ]
     },
     {
       "id": "franz-xaver-gruber",
-      "name": {
-        "en": "Franz Xaver Gruber",
-        "te": "ఫ్రాంజ్ జేవర్ గ్రూబర్"
-      },
-      "context": {
-        "en": "The carol was first heard in Oberndorf, Austria, on Christmas Eve in 1818."
-      },
-      "aliases": []
+      "name": "Franz Xaver Gruber",
+      "context": "The carol was first heard in Oberndorf, Austria, on Christmas Eve in 1818.",
+      "aliases": [
+        "ఫ్రాంజ్ జేవర్ గ్రూబర్"
+      ]
     },
     {
       "id": "balamuralikrishna",
-      "name": {
-        "en": "M. Balamuralikrishna",
-        "te": "ఎం. బాలమురళీకృష్ణ"
-      },
-      "context": {
-        "en": "The channel credits this version to M. Balamuralikrishna, the celebrated Carnatic vocalist."
-      },
-      "aliases": []
+      "name": "M. Balamuralikrishna",
+      "context": "The channel credits this version to M. Balamuralikrishna, the celebrated Carnatic vocalist.",
+      "aliases": [
+        "ఎం. బాలమురళీకృష్ణ"
+      ]
     },
     {
       "id": "pavan-kumar-konduru",
-      "name": {
-        "en": "Pavan Kumar Konduru",
-        "te": "పవన్ కుమార్ కొండూరు"
-      },
+      "name": "Pavan Kumar Konduru",
       "context": null,
-      "aliases": []
+      "aliases": [
+        "పవన్ కుమార్ కొండూరు"
+      ]
     },
     {
       "id": "traditional",
-      "name": {
-        "en": "Traditional folk song",
-        "te": "సంప్రదాయ జానపద గీతం"
-      },
-      "context": {
-        "en": "The song belongs to the Kannada folk tradition of pilgrims who climb to the shrine of Mahadeva."
-      },
-      "aliases": []
+      "name": "Traditional folk song",
+      "context": "The song belongs to the Kannada folk tradition of pilgrims who climb to the shrine of Mahadeva.",
+      "aliases": [
+        "సంప్రదాయ జానపద గీతం"
+      ]
     }
   ],
   "moods": [
     {
       "id": "peace",
-      "title": {
-        "en": "Peace",
-        "te": "శాంతి"
-      }
+      "title": "Peace"
     },
     {
       "id": "gratitude",
-      "title": {
-        "en": "Gratitude",
-        "te": "కృతజ్ఞత"
-      }
+      "title": "Gratitude"
     },
     {
       "id": "surrender",
-      "title": {
-        "en": "Surrender",
-        "te": "శరణాగతి"
-      }
+      "title": "Surrender"
     },
     {
       "id": "courage",
-      "title": {
-        "en": "Courage",
-        "te": "ధైర్యం"
-      }
+      "title": "Courage"
     },
     {
       "id": "clarity",
-      "title": {
-        "en": "Clarity",
-        "te": "స్పష్టత"
-      }
+      "title": "Clarity"
     }
   ],
-  "daily": {},
   "songs": [
     {
       "id": "tv033",
       "number": 33,
       "slug": "swamy-nadavavayya",
       "youtubeId": "VexwYahckcQ",
-      "title": {
-        "en": "Swamy Nadavavayya",
-        "te": "స్వామి నడవవయ్యా"
-      },
+      "title": "Swamy Nadavavayya",
       "aliases": [
         "Swami Nadavavayya",
         "Ayyappa",
-        "Sabarimala"
+        "Sabarimala",
+        "స్వామి నడవవయ్యా"
       ],
       "chapter": 2,
       "theme": "devotion",
@@ -577,16 +339,7 @@
       "duration": 250,
       "publishedAt": "2026-12-25T19:28:34-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita singing beside a lamp-lit, garlanded shrine",
-      "meaning": {
-        "en": "The walk to Sabarimala becomes a walk inward. The song follows a pilgrim through discipline and surrender, and through the meaning of Lord Ayyappa’s hand gesture, until the one he set out to find turns out to be his own deepest self."
-      },
+      "meaning": "The walk to Sabarimala becomes a walk inward. The song follows a pilgrim through discipline and surrender, and through the meaning of Lord Ayyappa’s hand gesture, until the one he set out to find turns out to be his own deepest self.",
       "credits": [
         [
           "Written and composed by",
@@ -632,14 +385,12 @@
       "number": 32,
       "slug": "silent-night",
       "youtubeId": "pHfEPaD7mLQ",
-      "title": {
-        "en": "Silent Night",
-        "te": "సైలెంట్ నైట్"
-      },
+      "title": "Silent Night",
       "aliases": [
         "Shishu Tatvam",
         "Christmas",
-        "Stille Nacht"
+        "Stille Nacht",
+        "సైలెంట్ నైట్"
       ],
       "chapter": 2,
       "theme": "devotion",
@@ -653,16 +404,7 @@
       "duration": 210,
       "publishedAt": "2026-12-18T19:30:08-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.5,
-        "x": 20,
-        "y": 20
-      },
-      "alt": "Smita singing on a blue, snow-lit winter night",
-      "meaning": {
-        "en": "A child asks for nothing and changes everyone in the room. This Christmas offering looks at the Divine arriving as an infant, and at a gentleness so sure of itself that it has nothing to prove."
-      },
+      "meaning": "A child asks for nothing and changes everyone in the room. This Christmas offering looks at the Divine arriving as an infant, and at a gentleness so sure of itself that it has nothing to prove.",
       "credits": [
         [
           "Composed by",
@@ -707,14 +449,12 @@
       "number": 31,
       "slug": "arati-aaku",
       "youtubeId": "g6mgsccHc7c",
-      "title": {
-        "en": "Arati Aaku",
-        "te": "ఆరటి ఆకు"
-      },
+      "title": "Arati Aaku",
       "aliases": [
         "Arati Aku",
         "Aarati Aaku",
-        "Banana leaf"
+        "Banana leaf",
+        "ఆరటి ఆకు"
       ],
       "chapter": 2,
       "theme": "wisdom",
@@ -728,16 +468,7 @@
       "duration": 217,
       "publishedAt": "2026-12-11T19:28:56-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita seated in a green garden chair among plants",
-      "meaning": {
-        "en": "A fly lands on a fresh banana leaf and the meal is called spoiled. With gentle wit the song asks what in this world has never been touched by another, and finds that the only purity worth guarding is a clear heart."
-      },
+      "meaning": "A fly lands on a fresh banana leaf and the meal is called spoiled. With gentle wit the song asks what in this world has never been touched by another, and finds that the only purity worth guarding is a clear heart.",
       "credits": [
         [
           "Written and composed by",
@@ -787,12 +518,10 @@
       "number": 30,
       "slug": "sarvam-brahmamayam",
       "youtubeId": "QL3A8UAWFgU",
-      "title": {
-        "en": "Sarvam Brahmamayam",
-        "te": "సర్వం బ్రహ్మమయం"
-      },
+      "title": "Sarvam Brahmamayam",
       "aliases": [
-        "Sarvam Brahma Mayam"
+        "Sarvam Brahma Mayam",
+        "సర్వం బ్రహ్మమయం"
       ],
       "chapter": 2,
       "theme": "wisdom",
@@ -806,16 +535,7 @@
       "duration": 232,
       "publishedAt": "2026-12-04T19:50:52-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Two young singers in orange and red among garden leaves",
-      "meaning": {
-        "en": "Everything is filled with the one reality. In a few luminous words the composer removes the distance between the sacred and the ordinary: there is nowhere to go to find it, because it is already here in every name and form."
-      },
+      "meaning": "Everything is filled with the one reality. In a few luminous words the composer removes the distance between the sacred and the ordinary: there is nowhere to go to find it, because it is already here in every name and form.",
       "credits": [
         [
           "Written by",
@@ -861,14 +581,12 @@
       "number": 29,
       "slug": "sojugada",
       "youtubeId": "smM-KReXi54",
-      "title": {
-        "en": "Sojugada",
-        "te": "సోజుగాద సూజు మల్లిగె"
-      },
+      "title": "Sojugada",
       "aliases": [
         "Sojugada Sooju Mallige",
         "Sojugadha Suju Mallige",
-        "Mahadeva"
+        "Mahadeva",
+        "సోజుగాద సూజు మల్లిగె"
       ],
       "chapter": 2,
       "theme": "devotion",
@@ -882,16 +600,7 @@
       "duration": 218,
       "publishedAt": "2026-11-27T19:25:59-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Two young singers in rose-coloured dress beside sunlit leaves",
-      "meaning": {
-        "en": "One devotee climbs a hill with jasmine for Mahadeva, and by the end a whole valley is singing. The folk song moves from the single voice that offers to the many who belong, and lets the work of preparing become the prayer."
-      },
+      "meaning": "One devotee climbs a hill with jasmine for Mahadeva, and by the end a whole valley is singing. The folk song moves from the single voice that offers to the many who belong, and lets the work of preparing become the prayer.",
       "credits": [
         [
           "Words and music",
@@ -936,13 +645,11 @@
       "number": 28,
       "slug": "margabandhu-stotram",
       "youtubeId": "85AqZ8RdGfs",
-      "title": {
-        "en": "Margabandhu Stotram",
-        "te": "మార్గబంధు స్తోత్రం"
-      },
+      "title": "Margabandhu Stotram",
       "aliases": [
         "Marga Bandhu",
-        "Shambho Mahadeva"
+        "Shambho Mahadeva",
+        "మార్గబంధు స్తోత్రం"
       ],
       "chapter": 2,
       "theme": "devotion",
@@ -956,16 +663,7 @@
       "duration": 240,
       "publishedAt": "2026-11-20T19:24:58-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita singing in a green and black saree before a blue mountain sky",
-      "meaning": {
-        "en": "Shiva is praised here as the companion who walks the road beside the traveller. The hymn moves from the fire that burns desire away to a depth that no wave can disturb, and makes the path itself the way home."
-      },
+      "meaning": "Shiva is praised here as the companion who walks the road beside the traveller. The hymn moves from the fire that burns desire away to a depth that no wave can disturb, and makes the path itself the way home.",
       "credits": [
         [
           "Words",
@@ -1011,14 +709,12 @@
       "number": 27,
       "slug": "ninnu-vidisi-undalenayya",
       "youtubeId": "b5kiobFj1Ds",
-      "title": {
-        "en": "Ninnu Vidisi Undalenayya",
-        "te": "నిన్ను విడిసి ఉండలేనయ్యా"
-      },
+      "title": "Ninnu Vidisi Undalenayya",
       "aliases": [
         "Ninnu Vidichi Undalenayya",
         "Ninnu Vidisi",
-        "Shiva"
+        "Shiva",
+        "నిన్ను విడిసి ఉండలేనయ్యా"
       ],
       "chapter": 2,
       "theme": "devotion",
@@ -1034,16 +730,7 @@
       "duration": 255,
       "publishedAt": "2026-11-13T19:25:38-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita singing with her mother and her daughter before a red temple curtain",
-      "meaning": {
-        "en": "The singer cannot bear to be parted from the Lord. Sung by Smita with her mother and her daughter at the start of Karthika Masam, it holds a child’s longing and the recognition that the child was never apart from the Father."
-      },
+      "meaning": "The singer cannot bear to be parted from the Lord. Sung by Smita with her mother and her daughter at the start of Karthika Masam, it holds a child’s longing and the recognition that the child was never apart from the Father.",
       "credits": [
         [
           "Words",
@@ -1093,13 +780,11 @@
       "number": 26,
       "slug": "telisite-mokshamu",
       "youtubeId": "L9bfscez40s",
-      "title": {
-        "en": "Telisite Mokshamu",
-        "te": "తెలిసితే మోక్షము"
-      },
+      "title": "Telisite Mokshamu",
       "aliases": [
         "Telisithe Mokshamu",
-        "Telisite Moksham"
+        "Telisite Moksham",
+        "తెలిసితే మోక్షము"
       ],
       "chapter": 2,
       "theme": "liberation",
@@ -1114,16 +799,7 @@
       "duration": 207,
       "publishedAt": "2026-11-06T19:12:24-08:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita singing at night with soft lights behind her",
-      "meaning": {
-        "en": "To know is freedom, and not to know is bondage. Annamacharya sets the two side by side and leaves the listener to notice the difference between simply living and being awake to one’s life."
-      },
+      "meaning": "To know is freedom, and not to know is bondage. Annamacharya sets the two side by side and leaves the listener to notice the difference between simply living and being awake to one’s life.",
       "credits": [
         [
           "Words",
@@ -1173,14 +849,12 @@
       "number": 25,
       "slug": "bhagavadgita",
       "youtubeId": "Tkjaw6EtlyY",
-      "title": {
-        "en": "Bhagavadgita",
-        "te": "భగవద్గీత"
-      },
+      "title": "Bhagavadgita",
       "aliases": [
         "Bhagavad Gita",
         "Bhagavath Geetha",
-        "Tasya Pragnya Pratishtitha"
+        "Tasya Pragnya Pratishtitha",
+        "భగవద్గీత"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -1194,16 +868,7 @@
       "duration": 195,
       "publishedAt": "2026-10-30T20:30:33-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.5,
-        "x": 2,
-        "y": 20
-      },
-      "alt": "Smita in a deep pink blouse against a violet cosmic backdrop",
-      "meaning": {
-        "en": "Verses from the Bhagavad Gita describe the person whose understanding stands steady. As the pull of attachment and ego loosens, attention turns from the passing world to what does not pass."
-      },
+      "meaning": "Verses from the Bhagavad Gita describe the person whose understanding stands steady. As the pull of attachment and ego loosens, attention turns from the passing world to what does not pass.",
       "credits": [
         [
           "Words",
@@ -1248,13 +913,11 @@
       "number": 24,
       "slug": "anti-antaka",
       "youtubeId": "gqYmhp2EkDU",
-      "title": {
-        "en": "Anti Antaka",
-        "te": "అంటీ అంటక"
-      },
+      "title": "Anti Antaka",
       "aliases": [
         "Anti Antaka",
-        "Anti Antakunda"
+        "Anti Antakunda",
+        "అంటీ అంటక"
       ],
       "chapter": 1,
       "theme": "liberation",
@@ -1269,16 +932,7 @@
       "duration": 220,
       "publishedAt": "2026-10-23T21:17:29-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "A singer in white before a carved temple tower",
-      "meaning": {
-        "en": "Touch the world, yet do not let it stick. The song places freedom inside ordinary life: love people fully, keep wise company, and let go only of the grip that ties the mind."
-      },
+      "meaning": "Touch the world, yet do not let it stick. The song places freedom inside ordinary life: love people fully, keep wise company, and let go only of the grip that ties the mind.",
       "credits": [
         [
           "Words",
@@ -1323,13 +977,11 @@
       "number": 23,
       "slug": "annapurna-ashtakam",
       "youtubeId": "YBp-qI_RRZ0",
-      "title": {
-        "en": "Annapurna Ashtakam",
-        "te": "అన్నపూర్ణాష్టకం"
-      },
+      "title": "Annapurna Ashtakam",
       "aliases": [
         "Annapoorna Ashtakam",
-        "Annapurnashtakam"
+        "Annapurnashtakam",
+        "అన్నపూర్ణాష్టకం"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -1343,16 +995,7 @@
       "duration": 230,
       "publishedAt": "2026-10-16T20:30:36-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita in a maroon saree beside a painting of Goddess Annapurna",
-      "meaning": {
-        "en": "A hymn to the Mother who feeds the world. It begins with food for the body and widens to compassion, peace and wisdom, until the one who gives and the one who receives are no longer two."
-      },
+      "meaning": "A hymn to the Mother who feeds the world. It begins with food for the body and widens to compassion, peace and wisdom, until the one who gives and the one who receives are no longer two.",
       "credits": [
         [
           "Words",
@@ -1397,13 +1040,11 @@
       "number": 22,
       "slug": "soundaryalahari",
       "youtubeId": "QMugSrRCYLc",
-      "title": {
-        "en": "Soundaryalahari",
-        "te": "సౌందర్యలహరి"
-      },
+      "title": "Soundaryalahari",
       "aliases": [
         "Soundarya Lahari",
-        "Saundarya Lahari"
+        "Saundarya Lahari",
+        "సౌందర్యలహరి"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -1417,16 +1058,7 @@
       "duration": 238,
       "publishedAt": "2026-10-09T20:30:52-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.65,
-        "x": 100,
-        "y": 20
-      },
-      "alt": "Smita against a red, wave-like sky",
-      "meaning": {
-        "en": "Four verses chosen from the hundred of the Waves of Beauty. They move from offering one’s life to the Mother, to seeing the universe as her play, to the discovery that the offering always belonged to her."
-      },
+      "meaning": "Four verses chosen from the hundred of the Waves of Beauty. They move from offering one’s life to the Mother, to seeing the universe as her play, to the discovery that the offering always belonged to her.",
       "credits": [
         [
           "Words",
@@ -1471,13 +1103,11 @@
       "number": 21,
       "slug": "kulamu-lona-nokadu",
       "youtubeId": "ShZCJX6vuAc",
-      "title": {
-        "en": "Kulamu Lona Nokadu",
-        "te": "కులములోన నొకడు"
-      },
+      "title": "Kulamu Lona Nokadu",
       "aliases": [
         "Kulamulo Nokkadu",
-        "Kulamu Lona Nokkadu"
+        "Kulamu Lona Nokkadu",
+        "కులములోన నొకడు"
       ],
       "chapter": 1,
       "theme": "together",
@@ -1491,16 +1121,7 @@
       "duration": 217,
       "publishedAt": "2026-10-02T20:30:04-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita singing in blue and maroon against a deep red wall",
-      "meaning": {
-        "en": "One good person can bring honour to a whole community. Vemana turns the usual order around: birth may give a name to live under, and character decides what that name is worth."
-      },
+      "meaning": "One good person can bring honour to a whole community. Vemana turns the usual order around: birth may give a name to live under, and character decides what that name is worth.",
       "credits": [
         [
           "Words",
@@ -1525,13 +1146,11 @@
       "number": 20,
       "slug": "nanati-brathuku",
       "youtubeId": "8jWRnPl_E1g",
-      "title": {
-        "en": "Nanati Brathuku",
-        "te": "నానాటి బతుకు"
-      },
+      "title": "Nanati Brathuku",
       "aliases": [
         "Nanati Bathuku",
-        "Naanaati Batuku Natakamu"
+        "Naanaati Batuku Natakamu",
+        "నానాటి బతుకు"
       ],
       "chapter": 1,
       "theme": "liberation",
@@ -1546,16 +1165,7 @@
       "duration": 244,
       "publishedAt": "2026-09-25T20:29:24-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita before green drapes and hanging lamps",
-      "meaning": {
-        "en": "Daily life is a play. We enter, take a part and leave the stage. Annamacharya asks who was watching all along, and points past birth and death to the freedom of knowing it."
-      },
+      "meaning": "Daily life is a play. We enter, take a part and leave the stage. Annamacharya asks who was watching all along, and points past birth and death to the freedom of knowing it.",
       "credits": [
         [
           "Words",
@@ -1596,13 +1206,11 @@
       "number": 19,
       "slug": "manujudai-putti",
       "youtubeId": "UNogIznHNtA",
-      "title": {
-        "en": "Manujudai Putti",
-        "te": "మనుజుడై పుట్టి"
-      },
+      "title": "Manujudai Putti",
       "aliases": [
         "Manujudayi Putti",
-        "Manujudai"
+        "Manujudai",
+        "మనుజుడై పుట్టి"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -1616,16 +1224,7 @@
       "duration": 233,
       "publishedAt": "2026-09-18T20:36:34-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 1,
-        "zoom": 1.75,
-        "x": 100,
-        "y": 20
-      },
-      "alt": "Smita in profile with festival lights glowing on red",
-      "meaning": {
-        "en": "Born human, we can spend a lifetime serving other people’s wants and our own. The kirtana asks what this birth is for, and turns attention to the Divine present in every being."
-      },
+      "meaning": "Born human, we can spend a lifetime serving other people’s wants and our own. The kirtana asks what this birth is for, and turns attention to the Divine present in every being.",
       "credits": [
         [
           "Words",
@@ -1678,13 +1277,11 @@
       "number": 18,
       "slug": "ganesh-pancharatnam",
       "youtubeId": "N3EUvLqqUAM",
-      "title": {
-        "en": "Ganesh Pancharatnam",
-        "te": "గణేశ పంచరత్నం"
-      },
+      "title": "Ganesh Pancharatnam",
       "aliases": [
         "Ganesha Pancharatnam",
-        "Mudakaratta Modakam"
+        "Mudakaratta Modakam",
+        "గణేశ పంచరత్నం"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -1698,16 +1295,7 @@
       "duration": 244,
       "publishedAt": "2026-09-11T20:30:44-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Two young singers in silk before green drapes and lamps",
-      "meaning": {
-        "en": "We ask Ganesha to clear the path. This hymn offers a second blessing beside the first: to see that the obstacles, too, have shaped us, and that the one we worship is also within."
-      },
+      "meaning": "We ask Ganesha to clear the path. This hymn offers a second blessing beside the first: to see that the obstacles, too, have shaped us, and that the one we worship is also within.",
       "credits": [
         [
           "Words",
@@ -1753,13 +1341,11 @@
       "number": 17,
       "slug": "pibare-rama-rasam",
       "youtubeId": "mnH2JqwdgpA",
-      "title": {
-        "en": "Pibare Rama Rasam",
-        "te": "పిబరే రామరసం"
-      },
+      "title": "Pibare Rama Rasam",
       "aliases": [
         "Pibare Ramarasam",
-        "Piba Re Rama Rasam"
+        "Piba Re Rama Rasam",
+        "పిబరే రామరసం"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -1773,16 +1359,7 @@
       "duration": 175,
       "publishedAt": "2026-09-04T20:35:40-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.75,
-        "x": 100,
-        "y": 20
-      },
-      "alt": "Smita in close-up beside framed paintings",
-      "meaning": {
-        "en": "Drink the essence of Rama’s name. Other sweetness fades with time, the song says, and this one does not: it carries the listener past grief and the fear of birth and death."
-      },
+      "meaning": "Drink the essence of Rama’s name. Other sweetness fades with time, the song says, and this one does not: it carries the listener past grief and the fear of birth and death.",
       "credits": [
         [
           "Words",
@@ -1824,13 +1401,11 @@
       "number": 16,
       "slug": "akati-velala",
       "youtubeId": "RsAPQfp-RlA",
-      "title": {
-        "en": "Akati Velala",
-        "te": "ఆకటి వేళల"
-      },
+      "title": "Akati Velala",
       "aliases": [
         "Aakati Velala",
-        "Akati Velala Alapaina Velala"
+        "Akati Velala Alapaina Velala",
+        "ఆకటి వేళల"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -1844,16 +1419,7 @@
       "duration": 218,
       "publishedAt": "2026-08-28T20:30:40-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.75,
-        "x": 100,
-        "y": 45
-      },
-      "alt": "Smita in close-up against a deep red background",
-      "meaning": {
-        "en": "In hunger, in exhaustion, when every other support has gone, the Name remains as a refuge. Annamacharya sings of a door that opens at the moment all the others have closed."
-      },
+      "meaning": "In hunger, in exhaustion, when every other support has gone, the Name remains as a refuge. Annamacharya sings of a door that opens at the moment all the others have closed.",
       "credits": [
         [
           "Words",
@@ -1894,13 +1460,11 @@
       "number": 15,
       "slug": "narayanachyutha",
       "youtubeId": "6753q5_z0uU",
-      "title": {
-        "en": "Narayanachyutha",
-        "te": "నారాయణాచ్యుత"
-      },
+      "title": "Narayanachyutha",
       "aliases": [
         "Narayana Achyuta",
-        "Narayanachyutananta Govinda Hari"
+        "Narayanachyutananta Govinda Hari",
+        "నారాయణాచ్యుత"
       ],
       "chapter": 1,
       "theme": "liberation",
@@ -1914,16 +1478,7 @@
       "duration": 166,
       "publishedAt": "2026-08-21T20:30:34-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.9,
-        "x": 100,
-        "y": 48
-      },
-      "alt": "Smita in the foreground with a violinist behind her",
-      "meaning": {
-        "en": "Joy and sorrow, gain and loss arrive and leave again. Seeing this clearly, the singer turns to the one refuge that stays. It is a quiet kind of letting go, with no rejection of life in it."
-      },
+      "meaning": "Joy and sorrow, gain and loss arrive and leave again. Seeing this clearly, the singer turns to the one refuge that stays. It is a quiet kind of letting go, with no rejection of life in it.",
       "credits": [
         [
           "Words",
@@ -1960,14 +1515,12 @@
       "number": 14,
       "slug": "desamante-matti-kaadoi",
       "youtubeId": "EUULkpZXO-4",
-      "title": {
-        "en": "Desamante Matti Kaadoi",
-        "te": "దేశమంటే మట్టి కాదోయ్"
-      },
+      "title": "Desamante Matti Kaadoi",
       "aliases": [
         "Desamunu Preminchumanna",
         "Desamante Matti Kadoy",
-        "Desabhakti"
+        "Desabhakti",
+        "దేశమంటే మట్టి కాదోయ్"
       ],
       "chapter": 1,
       "theme": "together",
@@ -1981,16 +1534,7 @@
       "duration": 212,
       "publishedAt": "2026-08-14T11:30:46-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Two young singers in red before a painted forest",
-      "meaning": {
-        "en": "A country is its people and not its soil. Gurajada’s poem asks for love of country to be shown in honest work, in sharing what we have and in standing beside a neighbour."
-      },
+      "meaning": "A country is its people and not its soil. Gurajada’s poem asks for love of country to be shown in honest work, in sharing what we have and in standing beside a neighbour.",
       "credits": [
         [
           "Words",
@@ -2023,13 +1567,11 @@
       "number": 13,
       "slug": "ekkadi-papamulu",
       "youtubeId": "goimDBcAFC0",
-      "title": {
-        "en": "Ekkadi Papamulu",
-        "te": "ఎక్కడి పాపములు"
-      },
+      "title": "Ekkadi Papamulu",
       "aliases": [
         "Yekkadi Papamulu",
-        "Ekkadi Paapamulu"
+        "Ekkadi Paapamulu",
+        "ఎక్కడి పాపములు"
       ],
       "chapter": 1,
       "theme": "liberation",
@@ -2043,16 +1585,7 @@
       "duration": 202,
       "publishedAt": "2026-08-07T20:49:51-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita and a violinist seated amid drifting white mist",
-      "meaning": {
-        "en": "Where is sin now, and where is merit? The kirtana describes a mind that has come to rest through surrender and a teacher’s grace, beyond the pairs of opposites that once pulled it about."
-      },
+      "meaning": "Where is sin now, and where is merit? The kirtana describes a mind that has come to rest through surrender and a teacher’s grace, beyond the pairs of opposites that once pulled it about.",
       "credits": [
         [
           "Words",
@@ -2089,13 +1622,11 @@
       "number": 12,
       "slug": "bhavamulona",
       "youtubeId": "KO2OUx0jTkY",
-      "title": {
-        "en": "Bhavamulona",
-        "te": "భావములోన"
-      },
+      "title": "Bhavamulona",
       "aliases": [
         "Bhavamu Lona",
-        "Bhaavamulona Baahyamunandunu"
+        "Bhaavamulona Baahyamunandunu",
+        "భావములోన"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -2109,16 +1640,7 @@
       "duration": 253,
       "publishedAt": "2026-07-31T20:43:53-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.55,
-        "x": 100,
-        "y": 30
-      },
-      "alt": "Smita wearing large glasses in golden evening light",
-      "meaning": {
-        "en": "In the feeling within and in the act without, remember Govinda. Annamacharya refuses to divide inner devotion from outer life, and finds the same presence in both."
-      },
+      "meaning": "In the feeling within and in the act without, remember Govinda. Annamacharya refuses to divide inner devotion from outer life, and finds the same presence in both.",
       "credits": [
         [
           "Words",
@@ -2159,13 +1681,11 @@
       "number": 11,
       "slug": "chinta-nastikala",
       "youtubeId": "Oy2IfckHNPs",
-      "title": {
-        "en": "Chinta Nastikala",
-        "te": "చింతా నాస్తికిల"
-      },
+      "title": "Chinta Nastikala",
       "aliases": [
         "Chinta Nasti Kila",
-        "Chintha Nasthikila"
+        "Chintha Nasthikila",
+        "చింతా నాస్తికిల"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -2179,16 +1699,7 @@
       "duration": 175,
       "publishedAt": "2026-07-24T21:00:44-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 1,
-        "zoom": 1.55,
-        "x": 100,
-        "y": 20
-      },
-      "alt": "Smita smiling with closed eyes in a night garden",
-      "meaning": {
-        "en": "For such a person there is no worry. The song lists what brings that ease about: self-mastery, kindness, good company, a teacher’s guidance and the joy of knowing the Self."
-      },
+      "meaning": "For such a person there is no worry. The song lists what brings that ease about: self-mastery, kindness, good company, a teacher’s guidance and the joy of knowing the Self.",
       "credits": [
         [
           "Words",
@@ -2229,13 +1740,11 @@
       "number": 10,
       "slug": "entha-maathramuna",
       "youtubeId": "BwtAMzpvGek",
-      "title": {
-        "en": "Entha Maathramuna",
-        "te": "ఎంత మాత్రమున"
-      },
+      "title": "Entha Maathramuna",
       "aliases": [
         "Entha Matramuna",
-        "Enta Matramuna Evvaru Talachina"
+        "Enta Matramuna Evvaru Talachina",
+        "ఎంత మాత్రమున"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -2250,16 +1759,7 @@
       "duration": 202,
       "publishedAt": "2026-07-17T21:10:45-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.5,
-        "x": 80,
-        "y": 60
-      },
-      "alt": "Smita in a red saree in a green, sunlit courtyard",
-      "meaning": {
-        "en": "As much as one can conceive, that much the Divine becomes. Vishnu, Shiva, Shakti or the formless: Annamacharya sees one truth meeting each seeker at the measure of their own understanding."
-      },
+      "meaning": "As much as one can conceive, that much the Divine becomes. Vishnu, Shiva, Shakti or the formless: Annamacharya sees one truth meeting each seeker at the measure of their own understanding.",
       "credits": [
         [
           "Words",
@@ -2304,14 +1804,12 @@
       "number": 9,
       "slug": "ye-kulajudaina",
       "youtubeId": "HCBM5NaN_50",
-      "title": {
-        "en": "Ye Kulajudaina",
-        "te": "ఏ కులజుడైన"
-      },
+      "title": "Ye Kulajudaina",
       "aliases": [
         "E Kulajudaina",
         "Ee Kulajudanaina Nemi",
-        "Ekulajudaina"
+        "Ekulajudaina",
+        "ఏ కులజుడైన"
       ],
       "chapter": 1,
       "theme": "together",
@@ -2325,16 +1823,7 @@
       "duration": 221,
       "publishedAt": "2026-07-10T20:59:30-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.6,
-        "x": 50,
-        "y": 55
-      },
-      "alt": "Smita singing at a microphone in a green and red saree among lamps",
-      "meaning": {
-        "en": "What does it matter which family a person was born into? Centuries ago Annamacharya sang that worth lies in goodness and devotion, and that before the Divine every label falls away."
-      },
+      "meaning": "What does it matter which family a person was born into? Centuries ago Annamacharya sang that worth lies in goodness and devotion, and that before the Divine every label falls away.",
       "credits": [
         [
           "Words",
@@ -2375,13 +1864,11 @@
       "number": 8,
       "slug": "maithreem-bhajata",
       "youtubeId": "50HGimaSQvI",
-      "title": {
-        "en": "Maithreem Bhajata",
-        "te": "మైత్రీం భజత"
-      },
+      "title": "Maithreem Bhajata",
       "aliases": [
         "Maitreem Bhajata",
-        "Maithreem Bhajatha"
+        "Maithreem Bhajatha",
+        "మైత్రీం భజత"
       ],
       "chapter": 1,
       "theme": "together",
@@ -2395,16 +1882,7 @@
       "duration": 194,
       "publishedAt": "2026-07-03T21:04:30-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.6,
-        "x": 50,
-        "y": 64
-      },
-      "alt": "Three young singers in white before a patterned rose wall",
-      "meaning": {
-        "en": "Cultivate friendship, and look on others as yourself. This benediction asks us to put down rivalry and war, and closes by wishing well to every living being."
-      },
+      "meaning": "Cultivate friendship, and look on others as yourself. This benediction asks us to put down rivalry and war, and closes by wishing well to every living being.",
       "credits": [
         [
           "Words",
@@ -2453,12 +1931,10 @@
       "number": 7,
       "slug": "yekkadi-manusha-janmam",
       "youtubeId": "pEx1Ono4ohM",
-      "title": {
-        "en": "Yekkadi Manusha Janmam",
-        "te": "ఎక్కడి మానుష జన్మం"
-      },
+      "title": "Yekkadi Manusha Janmam",
       "aliases": [
-        "Ekkadi Manusha Janmam"
+        "Ekkadi Manusha Janmam",
+        "ఎక్కడి మానుష జన్మం"
       ],
       "chapter": 1,
       "theme": "liberation",
@@ -2473,16 +1949,7 @@
       "duration": 232,
       "publishedAt": "2026-06-26T21:00:06-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.65,
-        "x": 0,
-        "y": 20
-      },
-      "alt": "Smita in a pink-bordered saree in a leafy temple garden",
-      "meaning": {
-        "en": "A human birth is rare, and it slips by easily. The song looks honestly at how much of it goes to passing pleasures, and asks for help in turning back to what matters."
-      },
+      "meaning": "A human birth is rare, and it slips by easily. The song looks honestly at how much of it goes to passing pleasures, and asks for help in turning back to what matters.",
       "credits": [
         [
           "Words",
@@ -2527,13 +1994,11 @@
       "number": 6,
       "slug": "goodu-chinaboyera",
       "youtubeId": "NYJCqWvveoo",
-      "title": {
-        "en": "Goodu Chinaboyera",
-        "te": "గూడు చిన్నబోయెరా"
-      },
+      "title": "Goodu Chinaboyera",
       "aliases": [
         "Gudu Chinnaboyera",
-        "Goodu Chinnaboyera"
+        "Goodu Chinnaboyera",
+        "గూడు చిన్నబోయెరా"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -2548,16 +2013,7 @@
       "duration": 250,
       "publishedAt": "2026-06-19T21:00:36-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.5,
-        "x": 8,
-        "y": 20
-      },
-      "alt": "An elder seated with his family around him in lamplight",
-      "meaning": {
-        "en": "The nest is empty and the parrot has flown. With this one picture the song speaks of the body as a home for a while, and of the self that goes on beyond it."
-      },
+      "meaning": "The nest is empty and the parrot has flown. With this one picture the song speaks of the body as a home for a while, and of the self that goes on beyond it.",
       "credits": [
         [
           "Words",
@@ -2602,14 +2058,12 @@
       "number": 5,
       "slug": "brahmamokkate",
       "youtubeId": "tftW9rlcoAc",
-      "title": {
-        "en": "Brahmamokkate",
-        "te": "బ్రహ్మమొక్కటే"
-      },
+      "title": "Brahmamokkate",
       "aliases": [
         "Brahmam Okate",
         "Brahmam Okkate",
-        "Tandanana Ahi"
+        "Tandanana Ahi",
+        "బ్రహ్మమొక్కటే"
       ],
       "chapter": 1,
       "theme": "together",
@@ -2623,16 +2077,7 @@
       "duration": 219,
       "publishedAt": "2026-06-12T21:00:02-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita smiling beside a gilded, lamp-lit deity",
-      "meaning": {
-        "en": "The ground under the rich and the poor is one, and so is the sun above them. Annamacharya sings that a single presence lives in every being. Smita dedicates her rendition to her grandmother."
-      },
+      "meaning": "The ground under the rich and the poor is one, and so is the sun above them. Annamacharya sings that a single presence lives in every being. Smita dedicates her rendition to her grandmother.",
       "credits": [
         [
           "Words",
@@ -2681,13 +2126,11 @@
       "number": 4,
       "slug": "vastha-vattidhe",
       "youtubeId": "i3zFV32ugG8",
-      "title": {
-        "en": "Vastha Vattidhe",
-        "te": "వస్తా వట్టిదే"
-      },
+      "title": "Vastha Vattidhe",
       "aliases": [
         "Vasta Vattide",
-        "Vasta Vattide Pota Vattide"
+        "Vasta Vattide Pota Vattide",
+        "వస్తా వట్టిదే"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -2702,16 +2145,7 @@
       "duration": 214,
       "publishedAt": "2026-06-05T21:00:00-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.4,
-        "x": 100,
-        "y": 20
-      },
-      "alt": "Smita singing beside a veena player",
-      "meaning": {
-        "en": "We arrive with nothing and leave with nothing. Wealth and rank stay behind, the song says, and only the good we have done travels with us."
-      },
+      "meaning": "We arrive with nothing and leave with nothing. Wealth and rank stay behind, the song says, and only the good we have done travels with us.",
       "credits": [
         [
           "Words",
@@ -2760,13 +2194,11 @@
       "number": 3,
       "slug": "bhaja-govindam",
       "youtubeId": "fQK2JWQfPJA",
-      "title": {
-        "en": "Bhaja Govindam",
-        "te": "భజ గోవిందం"
-      },
+      "title": "Bhaja Govindam",
       "aliases": [
         "Bhaja Govindham",
-        "Moha Mudgara"
+        "Moha Mudgara",
+        "భజ గోవిందం"
       ],
       "chapter": 1,
       "theme": "wisdom",
@@ -2782,16 +2214,7 @@
       "duration": 225,
       "publishedAt": "2026-05-29T21:00:01-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 3,
-        "zoom": 1.7,
-        "x": 100,
-        "y": 10
-      },
-      "alt": "Smita in warm light with tall brass temple lamps behind her",
-      "meaning": {
-        "en": "Also known as the hammer that breaks delusion, the hymn looks squarely at wealth, youth and pride and how quickly they go. It calls the listener to wake up while there is time."
-      },
+      "meaning": "Also known as the hammer that breaks delusion, the hymn looks squarely at wealth, youth and pride and how quickly they go. It calls the listener to wake up while there is time.",
       "credits": [
         [
           "Words",
@@ -2844,13 +2267,11 @@
       "number": 2,
       "slug": "nimishamainanu",
       "youtubeId": "ICGK9qK4HEY",
-      "title": {
-        "en": "Nimishamainanu",
-        "te": "నిమిషమైనను"
-      },
+      "title": "Nimishamainanu",
       "aliases": [
         "Nimisha Mainanu",
-        "Vemana Padyalu"
+        "Vemana Padyalu",
+        "నిమిషమైనను"
       ],
       "chapter": 1,
       "theme": "together",
@@ -2864,16 +2285,7 @@
       "duration": 169,
       "publishedAt": "2026-05-22T21:35:30-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 2,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 18
-      },
-      "alt": "Smita looking down over a carved wooden chair",
-      "meaning": {
-        "en": "Hold the mind still, even for a moment. Vemana’s verses ask what ritual is worth without a clean heart, and why anyone would search caves and forests for what already lives within."
-      },
+      "meaning": "Hold the mind still, even for a moment. Vemana’s verses ask what ritual is worth without a clean heart, and why anyone would search caves and forests for what already lives within.",
       "credits": [
         [
           "Words",
@@ -2939,13 +2351,11 @@
       "number": 1,
       "slug": "manasa-sancharare",
       "youtubeId": "-KNaOzP8nbs",
-      "title": {
-        "en": "Manasa Sancharare",
-        "te": "మానస సంచరరే"
-      },
+      "title": "Manasa Sancharare",
       "aliases": [
         "Maanasa Sancharare",
-        "Manasa Sanchara Re"
+        "Manasa Sanchara Re",
+        "మానస సంచరరే"
       ],
       "chapter": 1,
       "theme": "devotion",
@@ -2959,16 +2369,7 @@
       "duration": 190,
       "publishedAt": "2026-05-15T21:35:01-07:00",
       "status": "published",
-      "artwork": {
-        "frame": 1,
-        "zoom": 1.22,
-        "x": 50,
-        "y": 20
-      },
-      "alt": "Smita in a cream and red saree on a sunlit veranda",
-      "meaning": {
-        "en": "O mind, wander in the Divine. The first song of the series asks a restless mind to travel inward, and lets devotion be the path on which the small self opens into something larger."
-      },
+      "meaning": "O mind, wander in the Divine. The first song of the series asks a restless mind to travel inward, and lets devotion be the path on which the small self opens into something larger.",
       "credits": [
         [
           "Words",
