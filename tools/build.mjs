@@ -99,16 +99,11 @@ function playThumb(s, lang, sizes, entry, o = {}) {
   return `<button class="thumb" type="button" data-play="${s.id}" data-entry="${entry}" aria-label="${esc(t('play_song', { t: title(s, lang), d: time(s.duration) }))}">${songStill(s, sizes, { alt: '', ...o })}<span class="pl">${icon('play')}</span><span class="dur" aria-hidden="true">${time(s.duration)}</span></button>`;
 }
 const heart = (s, lang) => `<button class="heart" type="button" data-save="${s.id}" aria-pressed="false" aria-label="${esc(T(lang)('save', { t: title(s, lang) }))}">${icon('heart')}</button>`;
-// Listen page: the video's own YouTube thumbnail in the double gold frame, with its Tatvam tag
+// Every song card: the video's own YouTube thumbnail in the double gold frame, with its Tatvam tag
 function thumbCard(s, lang, entry, h, sizes = '(max-width:620px) 92vw, (max-width:1000px) 46vw, 380px') {
   const t = T(lang), id = s.youtubeId;
   return `<li class="card" data-id="${s.id}"><button class="thumb" type="button" data-play="${s.id}" data-entry="${entry}" aria-label="${esc(t('play_song', { t: title(s, lang), d: time(s.duration) }))}"><picture><source type="image/webp" srcset="${set(id, '', 1)}" sizes="${sizes}"><img class="tn" src="${yt(id, 'default', 'sd')}" srcset="${set(id)}" sizes="${sizes}" width="1280" height="720" alt="" loading="lazy" decoding="async"></picture><span class="num" data-n="${esc(t('tatvam_n', { n: s.number }))}"></span><span class="dur" aria-hidden="true">${time(s.duration)}</span><span class="pl">${icon('play')}</span></button><div class="card-b"><p class="meta">${esc(L(themes.get(s.theme).title, lang))}</p><${h} class="st"><a href="${songUrl(s, lang)}">${esc(title(s, lang))}</a></${h}>${second(s, lang)}<p class="who">${esc(s.artists.join(', '))}<span class="dot"></span>${esc(t('chapter_n', { n: s.chapter }))}</p></div>${heart(s, lang)}</li>`;
 }
-function card(s, lang, entry, h = 'h3', sizes = '(max-width:620px) 92vw, (max-width:1000px) 46vw, 380px') {
-  const t = T(lang);
-  return `<li class="card" data-id="${s.id}">${playThumb(s, lang, sizes, entry)}<div class="card-b"><p class="meta">${esc(t('tatvam_n', { n: s.number }))}<span class="th"><span class="dot"></span>${esc(L(themes.get(s.theme).title, lang))}</span></p><${h} class="st"><a href="${songUrl(s, lang)}">${esc(title(s, lang))}</a></${h}>${second(s, lang)}<p class="who">${esc(s.artists.join(', '))}<span class="dot"></span>${esc(t('chapter_n', { n: s.chapter }))}</p></div>${heart(s, lang)}</li>`;
-}
-const row = (s, lang, entry) => `<li class="row" data-id="${s.id}">${playThumb(s, lang, '120px', entry)}<div><a class="row-t" href="${songUrl(s, lang)}">${esc(title(s, lang))}</a><p class="who">${esc(T(lang)('tatvam_n', { n: s.number }))}<span class="dot"></span>${time(s.duration)}<span class="dot"></span>${esc(s.artists.join(', '))}</p></div>${heart(s, lang)}</li>`;
 const medal = (th, size = 112) => `<img src="/assets/art/${th.icon}.webp" width="${size}" height="${size}" alt="" loading="lazy" decoding="async">`;
 
 /* ───────── page shell ───────── */
@@ -263,7 +258,7 @@ function home(lang) {
 <section class="sec" id="more" aria-labelledby="picks-h">
   <div class="wrap">
     <h2 id="picks-h">${esc(t('picks_h'))}</h2>
-    <ul class="grid compact">${picks.map(s => card(s, lang, 'home')).join('')}</ul>
+    <ul class="grid framed">${picks.map(s => thumbCard(s, lang, 'home', 'h3')).join('')}</ul>
     <div class="prog">
       <div class="prog-h"><strong>${esc(t('progress', { n, total: cat.total }))}</strong><a class="btn" href="${url(lang, '/listen')}">${esc(t('view_all', { n }))}</a></div>
       <div class="prog-l" aria-hidden="true"><i style="--p:${n / cat.total}"></i></div>
@@ -341,7 +336,7 @@ function explore(lang) {
     return `<section class="way" id="${th.id}" data-way="${th.id}" aria-labelledby="w-${th.id}">
   <div class="way-h">${medal(th, 96)}<div><p class="way-t">${esc(L(th.title, lang))}</p><h2 id="w-${th.id}">${esc(L(th.prompt, lang))}</h2><p>${esc(L(th.intro, lang))}</p><p class="meta">${esc(t('across', { s: plural(t, 'songs', n), c: plural(t, 'concepts', cs.length) }))}</p>
   <div class="acts"><a class="btn way-open" href="${url(lang, '/explore')}?theme=${th.id}" data-pick="${th.id}">${esc(t('open_path'))}</a><button type="button" class="btn ghost" data-queue="${th.id}">${icon('play')}${esc(t('play_these'))}</button></div></div></div>
-  <div class="ideas">${cs.map(c => `<article class="idea" id="${c.id}"><h3>${esc(L(c.name, lang))}</h3><p class="idea-s">${esc(L(c.sub, lang))}</p>${enText(c.text, lang)}${enBadge(c.text, lang)}<ul class="rows">${inConcept(c.id).map(s => row(s, lang, 'explore')).join('')}</ul></article>`).join('')}</div>
+  <div class="ideas">${cs.map(c => `<article class="idea" id="${c.id}"><div class="idea-t"><h3>${esc(L(c.name, lang))}</h3><p class="idea-s">${esc(L(c.sub, lang))}</p>${enText(c.text, lang)}${enBadge(c.text, lang)}</div><ul class="rows grid framed${inConcept(c.id).length === 1 ? ' one' : ''}">${inConcept(c.id).map((s, i, a) => thumbCard(s, lang, 'explore', 'h4', a.length === 1 ? '(max-width:620px) 92vw, 600px' : '(max-width:620px) 92vw, (max-width:1000px) 46vw, 400px')).join('')}</ul></article>`).join('')}</div>
 </section>`;
   }).join('\n');
   const body = `
@@ -388,7 +383,7 @@ ${poet || s.lyrics || s.credits.length ? `<div class="sand"><div class="wrap rea
 </div></div>` : ''}
 </article>
 <nav class="wrap steps" aria-label="${esc(t('nav_listen'))}">${step(prev, 'prev')}${step(next, 'next')}</nav>
-${related.length ? `<section class="sec rel" aria-labelledby="rel-h"><div class="wrap"><h2 id="rel-h">${esc(t('related_h'))}</h2><ul class="grid compact">${related.map(x => card(x, lang, 'related')).join('')}</ul></div></section>` : ''}`;
+${related.length ? `<section class="sec rel" aria-labelledby="rel-h"><div class="wrap"><h2 id="rel-h">${esc(t('related_h'))}</h2><ul class="grid framed">${related.map(x => thumbCard(x, lang, 'related', 'h3')).join('')}</ul></div></section>` : ''}`;
   const thumb = yt(s.youtubeId, s.artwork.frame, 'maxres');
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'VideoObject', name: `${s.title.en} · Tatvamasi`, description: s.meaning.en, thumbnailUrl: [thumb], uploadDate: s.publishedAt, duration: iso(s.duration), embedUrl: `https://www.youtube.com/embed/${s.youtubeId}`, url: abs(songUrl(s, lang)) },
