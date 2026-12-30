@@ -6,10 +6,8 @@ Live at https://tatvamasi-pi.vercel.app. Built by [Swipeup Productions](https://
 ## Add a new song
 
 1. Open `data/catalogue.json` and copy the first entry in `songs`.
-2. Change `id`, `number`, `slug`, `youtubeId`, `title`, `duration` (seconds), `publishedAt`, `theme`, `concepts`, `artists`, `poet`, `meaning`, `credits`, `moods` and `alt`.
-3. Set `artwork.frame` to 1, 2 or 3, whichever YouTube still has the least text on it
-   (`https://i.ytimg.com/vi/VIDEO_ID/maxres1.jpg`, `maxres2.jpg`, `maxres3.jpg`). `zoom`, `x` and `y` crop it.
-4. Commit to `main`. Vercel builds the site. Counts, latest song, filters, progress, sitemap and the song's own page update by themselves.
+2. Change `id`, `number`, `slug`, `youtubeId`, `title`, `duration` (seconds), `publishedAt`, `theme`, `concepts`, `artists`, `poet`, `meaning`, `credits` and `moods`. The picture is the video's own YouTube thumbnail.
+3. Commit to `main`. Vercel builds the site. Counts, latest song, filters, progress, sitemap and the song's own page update by themselves.
 
 If something is wrong (a repeated number, a missing title, an unknown theme) the build stops, says why, and the live site stays as it was.
 
